@@ -14,6 +14,7 @@
 
 ### 精选项目
 
+- **ClipSignal** · 面向外贸团队的 Windows Codex 技能套件。已在冠英汽配案例验证可编辑的剪映草稿和跨平台买家核验，并随套件发布自研的微信视频号工作台与 MCP。 [项目仓库](https://github.com/yuxuan6426/clipsignal)
 - **Ansys PyAEDT-MCP** · 为 AEDT Student 版补充启动、连接及服务启动时自动连接支持，并提供文档和回归测试。改动于 2026 年 11 月 20 日随上游 PR #176 合入。 [原始贡献](https://github.com/ansys/pyaedt-mcp/pull/155) · [上游合并](https://github.com/ansys/pyaedt-mcp/pull/176)
 - **热鉴 · Thermal PDE Audit** · 用解析解和有限差分基线核验一维热传导量子线路仿真，提供 CPU 和壁仞 GPU 实验及可复核报告。 [项目仓库](https://github.com/yuxuan6426/thermal-pde-audit)
 - **EdgeInfer-Optimizer** · 主导混合精度端侧推理系统的架构与实现，交付可运行原型并完成性能实测。项目获安徽省级一等奖。 [交付案例](https://www.yuxuan.wiki/introduce#case-edgeinfer)
@@ -33,6 +34,7 @@ I’m Yuxuan Miao, a physics education undergraduate at Huainan Normal Universit
 
 ### Selected projects
 
+- **ClipSignal** · A Windows Codex skills suite for trade-show media and buyer research. The Kooying automotive parts case verified an editable Jianying draft and cross-platform buyer verification. Includes the open-source WeChat Channels workbench and MCP. [Repository](https://github.com/yuxuan6426/clipsignal)
 - **Ansys PyAEDT-MCP** · Contributed support for launching and connecting to AEDT Student Edition, including automatic connection at server startup, with documentation and regression tests. The change was merged upstream in PR #176 on November 20, 2026. [Original contribution](https://github.com/ansys/pyaedt-mcp/pull/155) · [Upstream merge](https://github.com/ansys/pyaedt-mcp/pull/176)
 - **Thermal PDE Audit** · Checks quantum circuit simulations of one-dimensional heat conduction against analytical and finite-difference baselines, with CPU and Biren GPU experiments and reports for review. [Repository](https://github.com/yuxuan6426/thermal-pde-audit)
 - **EdgeInfer-Optimizer** · Led the architecture and implementation of a mixed-precision edge inference system, delivered a working prototype, and benchmarked its performance. The project won first prize at the Anhui provincial level. [Case study](https://www.yuxuan.wiki/introduce#case-edgeinfer)
