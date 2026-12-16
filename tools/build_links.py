@@ -1,4 +1,4 @@
-"""Render the three warm-paper pixel-art link buttons (PORTFOLIO, ORCID, EMAIL).
+"""Render the three VS Code Light Modern pixel-art link buttons (PORTFOLIO, ORCID, EMAIL).
 
 Each image is exactly 1/3 of the 1018px card width with internal gaps placed so
 the outer left and right edges align pixel-for-pixel with profile_card.svg and
@@ -21,10 +21,10 @@ PX = 3                         # one sprite pixel
 GAP = 14                       # space between two buttons
 SLOT_W = CANVAS_W / 3
 BUTTON_W = (CANVAS_W - 2 * GAP) / 3
-HEIGHT = 20 * PX
-LABEL_FONT = 18
+HEIGHT = 18 * PX               # slightly sleeker VS Code Light Modern action button height
+LABEL_FONT = 17
 ICON_GAP = 12
-OUTLINE_MIX = 0.16
+OUTLINE_MIX = 0.14
 
 assert BUTTON_W % PX == 0, "button width must be a whole multiple of PX"
 
@@ -117,11 +117,11 @@ def envelope() -> str:
     return f'<g>{rattle}<path d="{path(ENVELOPE)}"/></g>'
 
 
-# (file slug, label, accent colour key, icon builder)
+# VS Code Light+ tri-syntax accents: Modern Blue, Emerald, Brick Red
 LINKS = (
-    ("portfolio", "PORTFOLIO", "key", monitor),
-    ("orcid", "ORCID", "value", orcid),
-    ("email", "EMAIL", "amber", envelope),
+    ("portfolio", "PORTFOLIO", "accent", monitor),
+    ("orcid", "ORCID", "green", orcid),
+    ("email", "EMAIL", "red", envelope),
 )
 
 
@@ -159,7 +159,7 @@ text {{white-space: pre;}}
 </style>
 <g class="px">
 <path d="{stepped(x, 0, BUTTON_W, HEIGHT)}" fill="{mix(c['bg'], c['fg'], OUTLINE_MIX)}"/>
-<path d="{stepped(x + PX, PX, BUTTON_W - 2 * PX, HEIGHT - 2 * PX)}" fill="{c['bg']}"/>
+<path d="{stepped(x + PX, PX, BUTTON_W - 2 * PX, HEIGHT - 2 * PX)}" fill="{c['chrome']}"/>
 <rect x="{x + 2 * PX:g}" y="{HEIGHT - 2 * PX}" width="{BUTTON_W - 4 * PX:g}" height="{PX}" fill="{accent}"/>
 <g fill="{accent}" transform="translate({left + icon_w / 2:.2f},{mid:g})">{icon()}</g>
 </g>

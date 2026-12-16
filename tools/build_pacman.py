@@ -1,14 +1,16 @@
-"""Render the warm-paper contribution calendar with Pac-Man and 3 classic arcade ghosts.
+"""Render the VS Code Light Modern contribution calendar with Pac-Man and 3 classic arcade ghosts.
 
 Reads cache/calendar.json (written by tools/fetch_stats.py) and writes
 pacman.svg aligned to the exact 1018px width of profile_card.svg.
 
 Features:
-- Warm Paper (#FAF8F5) framed board with crisp Ink-Blue 5-level contribution ramp.
+- VS Code Light Modern (#FFFFFF editor + #F8F8F8 panel tab header + #E5E5E5 border).
+- Crisp 5-level VS Code Blue contribution ramp.
 - Arcade Golden Pac-Man chomping through active contribution days in lock-step
   with a live counting score header.
-- Three classic arcade pixel ghosts (Vermilion, Cobalt, Warm Amber) with
-  alternating wavy skirts and directional eyes that track their movement heading.
+- Three classic arcade pixel ghosts in VS Code Light+ syntax accents
+  (Brick Red #C72E2E, Modern Blue #005FB8, Emerald #098658) with alternating
+  wavy skirts and directional eyes tracking their movement heading.
 
 Usage:
     python tools/build_pacman.py
@@ -22,7 +24,7 @@ import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from build_card import ADVANCE, THEME
+from build_card import ADVANCE, THEME, WINDOW_RX
 
 ROOT = Path(__file__).resolve().parent.parent
 CALENDAR_SRC = ROOT / "cache" / "calendar.json"
@@ -34,22 +36,23 @@ PITCH = 18                 # day-to-day spacing
 RADIUS = 3
 CANVAS_W = 1018            # matches profile_card.svg width
 MARGIN = 15
+PANEL_TAB_H = 30           # VS Code Light Modern bottom-panel header strip
 LABEL_COL = 38             # room for Mon/Wed/Fri left of the grid
-HEADER_FONT = 14
+HEADER_FONT = 13
 LABEL_FONT = 12
 
-# Ink-blue contribution ramp on Warm Paper (#FAF8F5)
+# VS Code Light Modern 5-level Blue contribution ramp on #FFFFFF
 RAMP = (
-    "#ECE7DF",  # level 0: subtle warm sand-stone
-    "#C4D6E4",  # level 1: pale ink wash
-    "#86A8C5",  # level 2: mid indigo
-    "#4B779D",  # level 3: deep slate-blue
-    "#1F3547",  # level 4: full indigo ink
+    "#EBEDF0",  # level 0: clean neutral empty cell
+    "#C7E0F4",  # level 1: pale azure
+    "#71AFE5",  # level 2: sky blue
+    "#2B88D8",  # level 3: vibrant blue
+    "#005FB8",  # level 4: VS Code Modern Blue
 )
 
 PACMAN_FILL = "#E59A00"
 GHOST_EYE_WHITE = "#FFFFFF"
-GHOST_PUPIL = "#1F3547"
+GHOST_PUPIL = "#1F2328"
 
 # --- Timing (s) -------------------------------------------------------------
 STEP = 0.075               # time to cross one day
@@ -58,12 +61,12 @@ OUTRO = 1.8                # empty calendar & final score, before reset
 EAT_AHEAD = 5              # px: day vanishes right as Pac-Man's mouth reaches it
 CHOMP = 0.24               # one open-half-shut-half mouth cycle
 
-# Three classic arcade ghosts: Vermilion, Cobalt, Warm Amber
+# Three classic arcade ghosts in VS Code Light+ syntax accents
 GHOSTS = (
     # (days behind, color, skirt stride seconds)
-    (5, "#D13D24", 0.30),
-    (8, "#1D5EA8", 0.34),
-    (11, "#C96818", 0.38),
+    (5, "#C72E2E", 0.30),   # VS Code Brick Red
+    (8, "#005FB8", 0.34),   # VS Code Modern Blue
+    (11, "#098658", 0.38),  # VS Code Emerald
 )
 TRAIL = tuple(lag for lag, _, _ in GHOSTS)
 
@@ -105,7 +108,6 @@ PAC_SHUT = """
 ..#####..
 """
 
-# 12x12 classic arcade ghost at 1.5px/pixel -> 18x18px matching Pac-Man
 GHOST_PX = (1.5, 1.5)
 
 GHOST_BODY = """
@@ -153,7 +155,6 @@ GHOST_SKIRT_B = """
 ..#......#..
 """
 
-# Eye sclera (two crisp 3x3 white eyes)
 GHOST_EYES = """
 ............
 ............
@@ -169,7 +170,6 @@ GHOST_EYES = """
 ............
 """
 
-# Directional 1x2 / 2x2 pupils inside the 3x3 eye sockets
 PUPILS_RIGHT = """
 ............
 ............
@@ -357,8 +357,8 @@ def build(cal: dict) -> str:
     weeks = cal["weeks"]
 
     left = MARGIN + LABEL_COL
-    header_y = MARGIN + HEADER_FONT
-    months_y = header_y + 26
+    header_y = 20
+    months_y = PANEL_TAB_H + 22
     top = months_y + 8
     grid_bottom = top + 6 * PITCH + CELL
     legend_y = grid_bottom + 24
@@ -388,7 +388,6 @@ def build(cal: dict) -> str:
                 f'{anim_discrete(tl, "visibility", ["visible", "hidden"], [0.0, t])}</use>'
             )
 
-    # Pre-build classic arcade ghost layers
     g_body = sprite_path(bitmap(GHOST_BODY), *GHOST_PX)
     g_skirt_a = sprite_path(bitmap(GHOST_SKIRT_A), *GHOST_PX)
     g_skirt_b = sprite_path(bitmap(GHOST_SKIRT_B), *GHOST_PX)
@@ -423,7 +422,6 @@ def build(cal: dict) -> str:
             f'</g>'
         )
 
-    # Pac-Man on top
     keys, heads = tl.motion(0)
     rot = (
         f'<animateTransform attributeName="transform" type="rotate" '
@@ -444,7 +442,7 @@ def build(cal: dict) -> str:
         f'<g visibility="hidden">{moving}{frames}</g></g></g>'
     )
 
-    # Arcade counting header
+    # Arcade score placed cleanly on the right of the VS Code panel header bar
     eaten.sort()
     steps, score = [(0.0, 0)], 0
     for t, count in eaten:
@@ -452,6 +450,12 @@ def build(cal: dict) -> str:
             score += count
             steps.append((t, score))
     width = len(f"{cal['total']:,}")
+    suffix = " contributions in the last year"
+    suffix_w = len(suffix) * HEADER_FONT * ADVANCE
+    num_w = width * HEADER_FONT * ADVANCE
+    num_x = CANVAS_W - MARGIN - suffix_w - num_w
+    words_x = num_x + num_w
+
     number = []
     for i, (t, value) in enumerate(steps):
         nxt = steps[i + 1][0] if i + 1 < len(steps) else None
@@ -463,10 +467,9 @@ def build(cal: dict) -> str:
             vals, times = ["hidden", "visible", "hidden"], [0.0, t, nxt]
         anim = anim_discrete(tl, "visibility", vals, times) if len(times) > 1 else ""
         number.append(
-            f'<tspan x="{MARGIN:g}" visibility="{"visible" if i == 0 else "hidden"}">'
+            f'<tspan x="{num_x:.2f}" visibility="{"visible" if i == 0 else "hidden"}">'
             f'{anim}{value:>{width},}</tspan>'
         )
-    words_x = MARGIN + width * HEADER_FONT * ADVANCE
 
     months = "".join(
         f'<text x="{left + col * PITCH:g}" y="{months_y:g}">{name}</text>'
@@ -486,6 +489,17 @@ def build(cal: dict) -> str:
         for i in range(5)
     )
 
+    panel_header = f"""
+<g clip-path="url(#pwin)">
+  <rect x="0" y="0" width="{CANVAS_W}" height="{PANEL_TAB_H}" fill="{c['chrome']}"/>
+  <line x1="0" y1="{PANEL_TAB_H - 0.5}" x2="{CANVAS_W}" y2="{PANEL_TAB_H - 0.5}" stroke="{c['border']}" stroke-width="1"/>
+  <text x="{MARGIN}" y="{header_y}" font-size="11.5px" fill="{c['fg']}" font-weight="bold">CONTRIBUTIONS</text>
+  <rect x="{MARGIN}" y="{PANEL_TAB_H - 2}" width="92" height="2" fill="{c['accent']}"/>
+  <text x="{MARGIN + 114}" y="{header_y}" font-size="11.5px" fill="{c['muted']}">OUTPUT</text>
+  <text x="{MARGIN + 178}" y="{header_y}" font-size="11.5px" fill="{c['muted']}">TERMINAL</text>
+</g>
+"""
+
     return f"""<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="{CANVAS_W}px" height="{height:g}px"
      viewBox="0 0 {CANVAS_W} {height:g}" font-family="ConsolasFallback,Consolas,Menlo,monospace">
@@ -499,17 +513,22 @@ def build(cal: dict) -> str:
 text, tspan {{white-space: pre;}}
 .px {{shape-rendering: crispEdges;}}
 </style>
-<defs><rect id="d" width="{CELL}" height="{CELL}" rx="{RADIUS}"/></defs>
-<rect x="0.5" y="0.5" width="{CANVAS_W - 1}px" height="{height - 1:g}px" fill="{c['bg']}" stroke="{c['border']}" stroke-width="1" rx="15"/>
-<text y="{header_y:g}" font-size="{HEADER_FONT}px" fill="{c['fg']}" font-weight="bold">{"".join(number)}</text>
-<text x="{words_x:g}" y="{header_y:g}" font-size="{HEADER_FONT}px" fill="{c['fg']}"> contributions in the last year</text>
-<g font-size="{LABEL_FONT}px" fill="{c['dots']}">{months}{days}
+<defs>
+  <rect id="d" width="{CELL}" height="{CELL}" rx="{RADIUS}"/>
+  <clipPath id="pwin"><rect x="0.5" y="0.5" width="{CANVAS_W - 1}" height="{height - 1:g}" rx="{WINDOW_RX}"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="{CANVAS_W - 1}px" height="{height - 1:g}px" fill="{c['bg']}" rx="{WINDOW_RX}"/>
+{panel_header}
+<text y="{header_y}" font-size="{HEADER_FONT}px" fill="{c['accent']}" font-weight="bold">{"".join(number)}</text>
+<text x="{words_x:.2f}" y="{header_y}" font-size="{HEADER_FONT}px" fill="{c['muted']}">{suffix}</text>
+<g font-size="{LABEL_FONT}px" fill="{c['muted']}">{months}{days}
 <text x="{swatch_x - 6:g}" y="{legend_y:g}" text-anchor="end">Less</text>
 <text x="{grid_right - more_w:g}" y="{legend_y:g}">More</text>
 </g>
 {swatches}
 {"".join(cells)}
 <g class="px">{"".join(sprites)}</g>
+<rect x="0.5" y="0.5" width="{CANVAS_W - 1}px" height="{height - 1:g}px" fill="none" stroke="{c['border']}" stroke-width="1" rx="{WINDOW_RX}"/>
 </svg>
 """
 

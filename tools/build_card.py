@@ -1,4 +1,4 @@
-"""Build the warm-paper neofetch profile card SVG (profile_card.svg).
+"""Build the VS Code Light Modern neofetch profile card SVG (profile_card.svg).
 
 Regenerated cleanly from assets/ascii-art.txt, assets/ascii-color.txt, and
 cache/stats.json. Every panel row is assembled from fixed segments and elastic
@@ -43,40 +43,44 @@ PANEL_COLS = 58
 
 MARGIN = 15
 GUTTER = 18
+TAB_H = 34
+STATUS_H = 24
+WINDOW_RX = 10
 
-# Warm Paper / Ink-Blue / Vermilion palette harmonised with @yuxuan6426 avatar.
+# VS Code Light Modern palette
 THEME = {
-    "bg": "#FAF8F5",
-    "border": "#E2DBD0",
-    "fg": "#1F3547",
-    "art": "#1F3547",
-    "art_soft": "#5A7388",
+    "bg": "#FFFFFF",
+    "chrome": "#F8F8F8",
+    "border": "#E5E5E5",
+    "split": "#ECECEC",
+    "fg": "#1F2328",
+    "muted": "#6E7681",
+    "art": "#1F2328",
+    "art_soft": "#656D76",
     "flower": "#D13D24",
-    "blush": "#E39B91",
-    "key": "#D13D24",
-    "value": "#1D5EA8",
-    "amber": "#C96818",
-    "add": "#1A7F37",
-    "del": "#C93228",
-    "dots": "#A39C92",
+    "blush": "#E6A39B",
+    "accent": "#005FB8",   # VS Code Modern Blue
+    "key": "#0451A5",      # VS Code Light+ Property Blue
+    "value": "#0E6E85",    # VS Code Light+ Type Teal (high-contrast)
+    "green": "#098658",    # VS Code Light+ Emerald
+    "red": "#C72E2E",      # VS Code Light+ Brick Red
+    "add": "#098658",
+    "del": "#C72E2E",
+    "dots": "#A6AEB8",
 }
 
 TITLE = "yuxuan@miao"
 
 INFO = [
-    ("OS", "Windows, Linux, Android"),
+    ("Role", "Physics Undergrad & AI Builder"),
     ("Uptime", None),
-    ("Host", "Huainan, Anhui, China"),
-    ("Kernel", "Physics Undergrad & AI Builder"),
-    ("IDE", "Antigravity, Codex, VS Code"),
+    ("School", "Huainan Normal Univ. · Anhui"),
+    ("Agents", "Codex, Claude Code, Antigravity, WorkBuddy"),
+    ("Tools", "VS Code, Ansys AEDT, Wolfram, Origin, MATLAB"),
     None,
-    ("Languages.Code", "Python, TypeScript, JS, Wolfram"),
-    ("Languages.Markup", "HTML, CSS, LaTeX, YAML, SQL"),
-    ("Languages.Real", "Chinese, English"),
-    None,
-    ("Focus.AI", "Agents, MCP, Codex Skills"),
-    ("Focus.Science", "Physics Sims, Quantum PDE, FDE"),
-    ("Hobbies", "Hackathons, Open Science, Video"),
+    ("Stack.Agent", "MCP, ASC 2.0, OpenHands, Multi-Agent"),
+    ("Stack.Compute", "Quantum PDE, ONNX/DirectML, FEM/EM"),
+    ("Stack.Build", "Python, TypeScript, FastAPI, WebGL/3D"),
 ]
 
 CONTACT = [
@@ -165,8 +169,8 @@ def info_row(key: str, value: str, eid: str | None = None) -> Row:
 
 def rule_row(label: str, bold: bool = False) -> Row:
     r = Row()
-    r.text(label, cls="title" if bold else None)
-    r.text(" -").fill("—", cls=None).text("-")
+    r.text(label, cls="title" if bold else "section")
+    r.text(" -", cls="cc").fill("—", cls="cc").text("-", cls="cc")
     return r
 
 
@@ -275,7 +279,6 @@ def build_loc_row(st: dict) -> Row:
     if row.fixed_len() + 1 <= PANEL_COLS:
         return row
 
-    # Graceful fallback for very large repositories so daily Actions never fail.
     loc_c = fmt_compact(raw["loc"]) if isinstance(raw.get("loc"), int) else st["loc"]
     add_c = fmt_compact(raw["added"]) if isinstance(raw.get("added"), int) else st["added"]
     del_c = fmt_compact(raw["deleted"]) if isinstance(raw.get("deleted"), int) else st["deleted"]
@@ -329,7 +332,7 @@ def build_panel(x: int, y0: float) -> tuple[list[str], int, float]:
             out.append(row.render(x, y, PANEL_COLS))
 
     y = y0 + (len(rows) + 1) * PANEL_LINE
-    out.append(f'<tspan x="{x}" y="{y:g}" class="key">&gt; </tspan>')
+    out.append(f'<tspan x="{x}" y="{y:g}" class="title">&gt; </tspan>')
     return out, len(rows) + 2, y
 
 
@@ -344,14 +347,23 @@ def build() -> str:
 
     panel_span = (panel_rows - 1) * PANEL_LINE
     art_span = (len(art) - 1) * art_line
+    body_pad = 18
     half = max(panel_span / 2 + LINE_PAD * PANEL_FONT, art_span / 2 + LINE_PAD * art_font)
-    axis = MARGIN + half
+    body_h = round(2 * (body_pad + half))
+    axis = TAB_H + body_h / 2
 
     panel_lines, _, prompt_y = build_panel(panel_x, axis - panel_span / 2 + LINE_MID * PANEL_FONT)
     art_y0 = axis - art_span / 2 + LINE_MID * art_font
 
     width = int(panel_x + PANEL_COLS * PANEL_FONT * ADVANCE + MARGIN)
-    height = round(2 * axis)
+    height = TAB_H + body_h + STATUS_H
+    status_y = TAB_H + body_h
+    split_x = int(MARGIN + ART_COL_WIDTH + GUTTER / 2)
+
+    art_tspans = "\n".join(
+        render_art_line(line, color_line, MARGIN, art_y0 + i * art_line)
+        for i, (line, color_line) in enumerate(zip(art, col))
+    )
 
     cursor_x = panel_x + 2 * PANEL_FONT * ADVANCE
     cursor_w = PANEL_FONT * ADVANCE
@@ -359,15 +371,44 @@ def build() -> str:
     cursor_y = prompt_y - PANEL_FONT * 0.76
     cursor_rect = (
         f'<rect x="{cursor_x:.2f}" y="{cursor_y:.2f}" width="{cursor_w:.2f}" '
-        f'height="{cursor_h:.2f}" rx="1.5" fill="{c["value"]}">'
+        f'height="{cursor_h:.2f}" rx="1.5" fill="{c["accent"]}">'
         f'<animate attributeName="opacity" values="1;0" keyTimes="0;0.5" '
         f'dur="1.06s" calcMode="discrete" repeatCount="indefinite"/></rect>'
     )
 
-    art_tspans = "\n".join(
-        render_art_line(line, color_line, MARGIN, art_y0 + i * art_line)
-        for i, (line, color_line) in enumerate(zip(art, col))
-    )
+    # VS Code Light Modern workbench chrome (tab bar + split divider + status bar)
+    chrome = f"""
+<g clip-path="url(#win)">
+  <rect x="0" y="0" width="{width}" height="{TAB_H}" fill="{c['chrome']}"/>
+  <line x1="194" y1="{TAB_H - 0.5}" x2="{width}" y2="{TAB_H - 0.5}" stroke="{c['border']}" stroke-width="1"/>
+  <!-- Active VS Code tab -->
+  <rect x="0" y="0" width="194" height="{TAB_H}" fill="{c['bg']}"/>
+  <rect x="0" y="0" width="194" height="2" fill="{c['accent']}"/>
+  <line x1="194.5" y1="0" x2="194.5" y2="{TAB_H}" stroke="{c['border']}" stroke-width="1"/>
+  <path d="M16 12l4 5-4 5m7 0h7" fill="none" stroke="{c['accent']}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="21.5" font-size="12.5px" fill="{c['fg']}" font-weight="bold">yuxuan@miao</text>
+  <text x="174" y="21" font-size="12px" fill="{c['muted']}">×</text>
+  <!-- Inactive secondary tab -->
+  <line x1="322.5" y1="0" x2="322.5" y2="{TAB_H}" stroke="{c['border']}" stroke-width="1"/>
+  <text x="214" y="21.5" font-size="12.5px" fill="{c['muted']}">README.md</text>
+  <!-- Right breadcrumb -->
+  <text x="{width - 16}" y="21" text-anchor="end" font-size="11.5px" fill="{c['muted']}">~/yuxuan6426 · Light Modern</text>
+
+  <!-- Subtle split-pane divider -->
+  <line x1="{split_x}.5" y1="{TAB_H}" x2="{split_x}.5" y2="{status_y}" stroke="{c['split']}" stroke-width="1"/>
+
+  <!-- Bottom VS Code Light Modern status bar -->
+  <rect x="0" y="{status_y}" width="{width}" height="{STATUS_H}" fill="{c['chrome']}"/>
+  <line x1="0" y1="{status_y + 0.5}" x2="{width}" y2="{status_y + 0.5}" stroke="{c['border']}" stroke-width="1"/>
+  <rect x="0" y="{status_y}" width="82" height="{STATUS_H}" fill="{c['accent']}"/>
+  <path d="M16 {status_y + 7.5}a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0 4v5.5m0-1.5c0-2 5-1.5 5-4.5" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="21" cy="{status_y + 8.5}" r="1.5" fill="#FFFFFF"/>
+  <text x="30" y="{status_y + 15.8}" font-size="11.5px" fill="#FFFFFF" font-weight="bold">main</text>
+  <circle cx="98" cy="{status_y + 12}" r="3" fill="{c['green']}"/>
+  <text x="108" y="{status_y + 15.8}" font-size="11.5px" fill="{c['muted']}">yuxuan6426 · Physics &amp; AI</text>
+  <text x="{width - 16}" y="{status_y + 15.8}" text-anchor="end" font-size="11.5px" fill="{c['muted']}">Spaces: 2    UTF-8    LF    VS Code Light Modern</text>
+</g>
+"""
 
     return f"""<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="{width}px" height="{height}px"
@@ -381,7 +422,8 @@ def build() -> str:
 }}
 .key {{fill: {c['key']};}}
 .value {{fill: {c['value']};}}
-.title {{fill: {c['key']}; font-weight: bold;}}
+.title {{fill: {c['accent']}; font-weight: bold;}}
+.section {{fill: {c['fg']}; font-weight: bold;}}
 .addColor {{fill: {c['add']};}}
 .delColor {{fill: {c['del']};}}
 .cc {{fill: {c['dots']};}}
@@ -390,7 +432,11 @@ def build() -> str:
 .blush {{fill: {c['blush']};}}
 text, tspan {{white-space: pre;}}
 </style>
-<rect x="0.5" y="0.5" width="{width - 1}px" height="{height - 1}px" fill="{c['bg']}" stroke="{c['border']}" stroke-width="1" rx="15"/>
+<defs>
+  <clipPath id="win"><rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="{WINDOW_RX}"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="{width - 1}px" height="{height - 1}px" fill="{c['bg']}" rx="{WINDOW_RX}"/>
+{chrome}
 <text fill="{c['art']}" font-size="{art_font:.2f}px" class="ascii">
 {art_tspans}
 </text>
@@ -398,6 +444,7 @@ text, tspan {{white-space: pre;}}
 {chr(10).join(panel_lines)}
 </text>
 {cursor_rect}
+<rect x="0.5" y="0.5" width="{width - 1}px" height="{height - 1}px" fill="none" stroke="{c['border']}" stroke-width="1" rx="{WINDOW_RX}"/>
 </svg>
 """
 

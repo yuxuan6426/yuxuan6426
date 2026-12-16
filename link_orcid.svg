@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="339.333px" height="60px"
-     viewBox="0 0 339.333 60" font-family="ConsolasFallback,Consolas,Menlo,monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="339.333px" height="54px"
+     viewBox="0 0 339.333 54" font-family="ConsolasFallback,Consolas,Menlo,monospace">
 <style>
 @font-face {
   src: local('Consolas'), local('Consolas Bold');
@@ -12,10 +12,10 @@ text {white-space: pre;}
 .px {shape-rendering: crispEdges;}
 </style>
 <g class="px">
-<path d="M7.66667 0h324v3h3v54h-3v3h-324v-3h-3v-54h3z" fill="#d7d9d9"/>
-<path d="M10.6667 3h318v3h3v48h-3v3h-318v-3h-3v-48h3z" fill="#FAF8F5"/>
-<rect x="10.6667" y="54" width="318" height="3" fill="#1D5EA8"/>
-<g fill="#1D5EA8" transform="translate(136.69,28.5)"><g><animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" keyTimes="0;0.8;0.9" dur="2.0s" calcMode="discrete" repeatCount="indefinite"/><path d="M-9 -15h18v3h-18zM-12 -12h24v3h-24zM-15 -9h6v3h-6zM-6 -9h3v3h-3zM6 -9h9v3h-9zM-15 -6h12v3h-12zM0 -6h6v3h-6zM9 -6h6v3h-6zM-15 -3h6v3h-6zM-6 -3h3v3h-3zM0 -3h6v3h-6zM9 -3h6v3h-6zM-15 0h6v3h-6zM-6 0h3v3h-3zM0 0h6v3h-6zM9 0h6v3h-6zM-15 3h6v3h-6zM-6 3h3v3h-3zM0 3h6v3h-6zM9 3h6v3h-6zM-15 6h6v3h-6zM-6 6h3v3h-3zM6 6h9v3h-9zM-12 9h24v3h-24zM-9 12h18v3h-18z"/></g></g>
+<path d="M7.66667 0h324v3h3v48h-3v3h-324v-3h-3v-48h3z" fill="#e0e0e1"/>
+<path d="M10.6667 3h318v3h3v42h-3v3h-318v-3h-3v-42h3z" fill="#F8F8F8"/>
+<rect x="10.6667" y="48" width="318" height="3" fill="#098658"/>
+<g fill="#098658" transform="translate(138.19,25.5)"><g><animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" keyTimes="0;0.8;0.9" dur="2.0s" calcMode="discrete" repeatCount="indefinite"/><path d="M-9 -15h18v3h-18zM-12 -12h24v3h-24zM-15 -9h6v3h-6zM-6 -9h3v3h-3zM6 -9h9v3h-9zM-15 -6h12v3h-12zM0 -6h6v3h-6zM9 -6h6v3h-6zM-15 -3h6v3h-6zM-6 -3h3v3h-3zM0 -3h6v3h-6zM9 -3h6v3h-6zM-15 0h6v3h-6zM-6 0h3v3h-3zM0 0h6v3h-6zM9 0h6v3h-6zM-15 3h6v3h-6zM-6 3h3v3h-3zM0 3h6v3h-6zM9 3h6v3h-6zM-15 6h6v3h-6zM-6 6h3v3h-3zM6 6h9v3h-9zM-12 9h24v3h-24zM-9 12h18v3h-18z"/></g></g>
 </g>
-<text x="163.69" y="34.80" font-size="18px" fill="#1F3547" font-weight="bold">ORCID</text>
+<text x="165.19" y="31.45" font-size="17px" fill="#1F2328" font-weight="bold">ORCID</text>
 </svg>
