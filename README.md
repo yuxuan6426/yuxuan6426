@@ -10,15 +10,26 @@
 
 ### 代表项目
 
-| 项目 | 方向 | 简介 | 链接 |
-| :--- | :--- | :--- | :--- |
-| **[生生 · Eve of RSI](https://github.com/yuxuan6426/eve-of-rsi)** | `Agent` | 跨 Codex、Claude Code、Antigravity 复用的自维护 Agent 技能框架，独立运行环境，换工具也不容易跑偏（`v2.0.0`）。 | [官网](https://yuxuan6426.github.io/eve-of-rsi/) · [仓库](https://github.com/yuxuan6426/eve-of-rsi) |
-| **[Ansys PyAEDT-MCP](https://github.com/yuxuan6426/pyaedt-mcp)** | `开源贡献` | 给 Ansys 官方电磁仿真 MCP 补上了学生版（AEDT Student）的识别与自动连接，已通过 PR #176 合进官方 `main`。 | [PR #155](https://github.com/ansys/pyaedt-mcp/pull/155) · [合入 #176](https://github.com/ansys/pyaedt-mcp/pull/176) · [仓库](https://github.com/yuxuan6426/pyaedt-mcp) |
-| **[量融智枢 · Q-Fintelligence](https://github.com/yuxuan6426/Q-Fintelligence-Pages)** | `量子 × Agent` | 接入天衍量子计算云的金融分析与多 Agent 协作软件，已打包 Windows 安装包 `v2.1.0` 并附带 SHA-256 校验。 | [官网](https://yuxuan6426.github.io/Q-Fintelligence-Pages/) · [下载 v2.1.0](https://github.com/yuxuan6426/Q-Fintelligence-Pages/releases/tag/v2.1.0) · [仓库](https://github.com/yuxuan6426/Q-Fintelligence-Pages) |
-| **[ClipSignal](https://github.com/yuxuan6426/clipsignal)** | `外贸 × AI` | 外贸展会内容与线索整理工具：把企业素材自动编成 22 秒双语可编辑剪映草稿，并从视频号公开评论里整理带原出处的买家线索。 | [官网](https://yuxuan6426.github.io/clipsignal/) · [核验](https://yuxuan6426.github.io/clipsignal/guide/#proof) · [仓库](https://github.com/yuxuan6426/clipsignal) |
-| **[热鉴 · Thermal PDE Audit](https://github.com/yuxuan6426/thermal-pde-audit)** | `科学计算` | 输入一句一维热传导问题，同时跑解析解、有限差分和国产壁仞 GPU 量子仿真，自动核对守恒与误差（相对 L₂ 误差 10⁻⁴ 量级），获书生国智科探赛双奖。 | [书生平台](https://discovery.intern-ai.org.cn/scp/skill/456) · [仓库](https://github.com/yuxuan6426/thermal-pde-audit) |
-| **[物理仿真与交互实验](https://github.com/yuxuan6426/phy-sim-llm)** | `物理仿真` | 包含 1 T 磁场电极–溶液界面交互报告（MATLAB / Wolfram / Python 互验）、三维电磁粒子实验台（国家级大创）和杨氏双缝仿真（《物理通报》一作论文配套）。 | [1 T 报告](https://yuxuan6426.github.io/electrode-lorentz-1t/) · [电磁实验](https://virtuallab.yuxuan.wiki/) · [杨氏双缝](https://yslit.yuxuan.wiki/) |
-| **[3D 文物展台 & 县城浮世绘](https://github.com/yuxuan6426/relic-digital-pavilion)** | `交互与人文` | 适配展厅触控大屏与手机的 3D 文物展台、寿州窑 78 件文物离线展台，以及收录 427 张人物卡和 12 话竖屏连环画的《县城浮世绘》。 | [3D 展台](https://relic.yuxuan.wiki/) · [寿州窑](https://shouzhou-kiln-interactive.yuxuan.wiki/) · [浮世绘](https://xian.yuxuan.wiki/) |
+- **[生生 · Eve of RSI](https://github.com/yuxuan6426/eve-of-rsi)** `Agent` · [官网](https://yuxuan6426.github.io/eve-of-rsi/) · [仓库](https://github.com/yuxuan6426/eve-of-rsi)  
+  跨 Codex、Claude Code、Antigravity 复用的自维护 Agent 技能框架，独立运行环境，换工具也不容易跑偏（`v2.0.0`）。
+
+- **[Ansys PyAEDT-MCP](https://github.com/yuxuan6426/pyaedt-mcp)** `开源贡献` · [PR #155](https://github.com/ansys/pyaedt-mcp/pull/155) · [合入 #176](https://github.com/ansys/pyaedt-mcp/pull/176) · [仓库](https://github.com/yuxuan6426/pyaedt-mcp)  
+  给 Ansys 官方电磁仿真 MCP 补上了学生版（AEDT Student）的识别与自动连接，已通过 PR #176 合进官方 `main`。
+
+- **[量融智枢 · Q-Fintelligence](https://github.com/yuxuan6426/Q-Fintelligence-Pages)** `量子 × Agent` · [官网](https://yuxuan6426.github.io/Q-Fintelligence-Pages/) · [下载 v2.1.0](https://github.com/yuxuan6426/Q-Fintelligence-Pages/releases/tag/v2.1.0) · [仓库](https://github.com/yuxuan6426/Q-Fintelligence-Pages)  
+  接入天衍量子计算云的金融分析与多 Agent 协作软件，已打包 Windows 安装包 `v2.1.0` 并附带 SHA-256 校验。
+
+- **[ClipSignal](https://github.com/yuxuan6426/clipsignal)** `外贸 × AI` · [官网](https://yuxuan6426.github.io/clipsignal/) · [核验](https://yuxuan6426.github.io/clipsignal/guide/#proof) · [仓库](https://github.com/yuxuan6426/clipsignal)  
+  外贸展会内容与线索整理工具：把企业素材自动编成 22 秒双语可编辑剪映草稿，并从视频号公开评论里整理带原出处的买家线索。
+
+- **[热鉴 · Thermal PDE Audit](https://github.com/yuxuan6426/thermal-pde-audit)** `科学计算` · [书生平台](https://discovery.intern-ai.org.cn/scp/skill/456) · [仓库](https://github.com/yuxuan6426/thermal-pde-audit)  
+  输入一句一维热传导问题，同时跑解析解、有限差分和国产壁仞 GPU 量子仿真，自动核对守恒与误差（相对 L₂ 误差 10⁻⁴ 量级），获书生国智科探赛双奖。
+
+- **[物理仿真与交互实验](https://github.com/yuxuan6426/phy-sim-llm)** `物理仿真` · [1 T 报告](https://yuxuan6426.github.io/electrode-lorentz-1t/) · [电磁实验](https://virtuallab.yuxuan.wiki/) · [杨氏双缝](https://yslit.yuxuan.wiki/)  
+  包含 1 T 磁场电极–溶液界面交互报告（MATLAB / Wolfram / Python 互验）、三维电磁粒子实验台（国家级大创）和杨氏双缝仿真（《物理通报》一作论文配套）。
+
+- **[3D 文物展台 & 县城浮世绘](https://github.com/yuxuan6426/relic-digital-pavilion)** `交互与人文` · [3D 展台](https://relic.yuxuan.wiki/) · [寿州窑](https://shouzhou-kiln-interactive.yuxuan.wiki/) · [浮世绘](https://xian.yuxuan.wiki/)  
+  适配展厅触控大屏与手机的 3D 文物展台、寿州窑 78 件文物离线展台，以及收录 427 张人物卡和 12 话竖屏连环画的《县城浮世绘》。
 
 <details>
 <summary><strong>其他开源项目</strong></summary>
