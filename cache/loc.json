@@ -27,7 +27,7 @@
   "yuxuan6426/ElectromagnetismDrill": {
     "added": 9671,
     "deleted": 1,
-    "oid": "b091f3eb40bac578e755cb0ae603fa5774cc9634"
+    "oid": "8bf57c5b3536de72602ae7d5c47b5c03038d5637"
   },
   "yuxuan6426/MechanicsDrill": {
     "added": 9570,
@@ -52,12 +52,17 @@
   "yuxuan6426/agent-letters": {
     "added": 0,
     "deleted": 0,
-    "oid": "acb1a756ee6ab3b8fb21d9451c17bb8eea496c6d"
+    "oid": "f731d768d35a8959771c8fb15047f332bfcfa427"
   },
   "yuxuan6426/anhui-rural-survey": {
     "added": 87144,
     "deleted": 5292,
     "oid": "63e6b34f72f1f901c893091224aa3ca8b667d547"
+  },
+  "yuxuan6426/asc-bot-forge": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "aea1cbc3fc473cdd92617986c8cffaebac5c5a68"
   },
   "yuxuan6426/aufe-literature": {
     "added": 3315,
@@ -113,6 +118,11 @@
     "added": 13258,
     "deleted": 744,
     "oid": "052e04d4beaf4dc8909c784beabb27bb7a4ea42f"
+  },
+  "yuxuan6426/liangrong-nexus": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "78a08b82e271873edf6161b05c2a081608433e1b"
   },
   "yuxuan6426/litz-wire-research": {
     "added": 1284845,
@@ -210,8 +220,8 @@
     "oid": "af9f520e5813904987e718b28281e5d699d17142"
   },
   "yuxuan6426/yuxuan6426": {
-    "added": 293,
-    "deleted": 217,
-    "oid": "a3e1c19b6146340f4c75987fb91b7ac7553b16d6"
+    "added": 307,
+    "deleted": 231,
+    "oid": "88a5b0361c7ac4ca59e28dcc44a76c715235e2a7"
   }
 }
