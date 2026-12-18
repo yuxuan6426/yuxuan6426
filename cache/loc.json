@@ -99,6 +99,16 @@
     "deleted": 0,
     "oid": "82e94f97b05ae2302d5da23a76f2e8e1ef06ee34"
   },
+  "yuxuan6426/fandeng-bookstore-psi": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "7c9006a129bcaeb6f9bfeee4a4c5ab2f93501f08"
+  },
+  "yuxuan6426/fandeng-psi-bot": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "1ff2ca4a72d5a4b74cb8e0aa69396efe729980cc"
+  },
   "yuxuan6426/general-physics-lab": {
     "added": 2208096,
     "deleted": 30010,
@@ -134,6 +144,16 @@
     "deleted": 930811,
     "oid": "33e7e3b761a53bebc1dfcfcb7365dc9d377c119c"
   },
+  "yuxuan6426/molly-psi-bot": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "667bbe981b28a4f6cfe9f13e1a13aa3bea031a20"
+  },
+  "yuxuan6426/molly-store-psi": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "da3e1665024f78e18fe12178bb92bc7f413e6875"
+  },
   "yuxuan6426/nanxing-aiv": {
     "added": 262799,
     "deleted": 65477,
@@ -154,6 +174,16 @@
     "deleted": 64,
     "oid": "71deac1f6c3054e1a25601dedd07eb393dd6733f"
   },
+  "yuxuan6426/paris-baguette-psi": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "6f498c42865901ff3140670c3c03789554c67418"
+  },
+  "yuxuan6426/paris-baguette-psi-bot": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "4110732cd6680dc304011aae9f90eec4a5cc2017"
+  },
   "yuxuan6426/phy-sim-llm": {
     "added": 149334,
     "deleted": 523,
@@ -163,6 +193,11 @@
     "added": 1286,
     "deleted": 0,
     "oid": "5e0a5ee368845e484b8c01e9d77316a94b0b49e9"
+  },
+  "yuxuan6426/procurement-psi-suite": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "d7fe7952bec5a0e55df2dfa8f7c42f06508e0299"
   },
   "yuxuan6426/pwsh-ssh-bridge": {
     "added": 3136,
@@ -220,8 +255,8 @@
     "oid": "af9f520e5813904987e718b28281e5d699d17142"
   },
   "yuxuan6426/yuxuan6426": {
-    "added": 307,
-    "deleted": 231,
-    "oid": "88a5b0361c7ac4ca59e28dcc44a76c715235e2a7"
+    "added": 342,
+    "deleted": 252,
+    "oid": "71f300355521985da25182e6af3eec90fcc382ac"
   }
 }
