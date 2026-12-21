@@ -44,15 +44,10 @@
     "deleted": 1320,
     "oid": "11107350f73f088305f1881619d847162b210c0c"
   },
-  "yuxuan6426/Q-Fintelligence-Pages": {
-    "added": 0,
-    "deleted": 0,
-    "oid": "f63a2d5104b05aaa5926b04b3a15b85637081422"
-  },
   "yuxuan6426/agent-letters": {
     "added": 0,
     "deleted": 0,
-    "oid": "f731d768d35a8959771c8fb15047f332bfcfa427"
+    "oid": "7d9841e9935dd52956659cf8b11d5d305e131190"
   },
   "yuxuan6426/anhui-rural-survey": {
     "added": 87144,
@@ -102,12 +97,12 @@
   "yuxuan6426/fandeng-bookstore-psi": {
     "added": 0,
     "deleted": 0,
-    "oid": "7c9006a129bcaeb6f9bfeee4a4c5ab2f93501f08"
+    "oid": "e316388401be1768bed20d621b0b37f10b52b24d"
   },
   "yuxuan6426/fandeng-psi-bot": {
     "added": 0,
     "deleted": 0,
-    "oid": "1ff2ca4a72d5a4b74cb8e0aa69396efe729980cc"
+    "oid": "a9634b6e6f6fe18f70c226018b7b8890737594e4"
   },
   "yuxuan6426/general-physics-lab": {
     "added": 2208096,
@@ -132,7 +127,7 @@
   "yuxuan6426/liangrong-nexus": {
     "added": 0,
     "deleted": 0,
-    "oid": "78a08b82e271873edf6161b05c2a081608433e1b"
+    "oid": "8f807d967233a2c7924f0110fa1da20c919610c2"
   },
   "yuxuan6426/litz-wire-research": {
     "added": 1284845,
@@ -147,12 +142,12 @@
   "yuxuan6426/molly-psi-bot": {
     "added": 0,
     "deleted": 0,
-    "oid": "667bbe981b28a4f6cfe9f13e1a13aa3bea031a20"
+    "oid": "71c318cb5837c4922f69f9630980d4b5a4ec6cbf"
   },
   "yuxuan6426/molly-store-psi": {
     "added": 0,
     "deleted": 0,
-    "oid": "da3e1665024f78e18fe12178bb92bc7f413e6875"
+    "oid": "cca9b6f6b86d74dc4c8dbee729a4e02dd756cee9"
   },
   "yuxuan6426/nanxing-aiv": {
     "added": 262799,
@@ -177,12 +172,12 @@
   "yuxuan6426/paris-baguette-psi": {
     "added": 0,
     "deleted": 0,
-    "oid": "6f498c42865901ff3140670c3c03789554c67418"
+    "oid": "ac51c55ab8dcd8185418a1afcaff2108ffd803cd"
   },
   "yuxuan6426/paris-baguette-psi-bot": {
     "added": 0,
     "deleted": 0,
-    "oid": "4110732cd6680dc304011aae9f90eec4a5cc2017"
+    "oid": "a69b3d72a476e48d7f95b46e4ebc2a2e090e496b"
   },
   "yuxuan6426/phy-sim-llm": {
     "added": 149334,
@@ -193,11 +188,6 @@
     "added": 1286,
     "deleted": 0,
     "oid": "5e0a5ee368845e484b8c01e9d77316a94b0b49e9"
-  },
-  "yuxuan6426/procurement-psi-suite": {
-    "added": 0,
-    "deleted": 0,
-    "oid": "d7fe7952bec5a0e55df2dfa8f7c42f06508e0299"
   },
   "yuxuan6426/pwsh-ssh-bridge": {
     "added": 3136,
@@ -249,19 +239,14 @@
     "deleted": 0,
     "oid": "0f10db9818920f8d79641b23d9311c4877f67702"
   },
-  "yuxuan6426/yonglian-commercial-ops-skills": {
-    "added": 0,
-    "deleted": 0,
-    "oid": "caf32aec5e03e4afcb9b17f80d14f288a68db46d"
-  },
   "yuxuan6426/yunfu-mcp-windows": {
     "added": 189,
     "deleted": 40,
     "oid": "af9f520e5813904987e718b28281e5d699d17142"
   },
   "yuxuan6426/yuxuan6426": {
-    "added": 430,
-    "deleted": 292,
-    "oid": "92027968bfe82dfecfb2f4a0137004377714b719"
+    "added": 460,
+    "deleted": 346,
+    "oid": "dba525f95d4fcdd90343489d5919f99cf33f84a8"
   }
 }
