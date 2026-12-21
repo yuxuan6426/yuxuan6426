@@ -10,17 +10,27 @@
 
 ### 代表项目
 
-- **[生生 · Eve of RSI](https://github.com/yuxuan6426/eve-of-rsi)** `Agent` · [官网](https://yuxuan6426.github.io/eve-of-rsi/) · [仓库](https://github.com/yuxuan6426/eve-of-rsi)  
-  跨 Codex、Claude Code、Antigravity 复用的自维护 Agent 技能框架，独立运行环境，换工具也不容易跑偏（`v2.0.0`）。
+#### 工程实践与多智能体
 
-- **[Ansys PyAEDT-MCP](https://github.com/yuxuan6426/pyaedt-mcp)** `开源贡献` · [PR #155](https://github.com/ansys/pyaedt-mcp/pull/155) · [合入 #176](https://github.com/ansys/pyaedt-mcp/pull/176) · [仓库](https://github.com/yuxuan6426/pyaedt-mcp)  
-  给 Ansys 官方电磁仿真 MCP 补上了学生版（AEDT Student）的识别与自动连接，已通过 PR #176 合进官方 `main`。
-
-- **[量融智枢 · Q-Fintelligence](https://github.com/yuxuan6426/Q-Fintelligence-Pages)** `量子 × Agent` · [官网](https://yuxuan6426.github.io/Q-Fintelligence-Pages/) · [下载 v2.1.0](https://github.com/yuxuan6426/Q-Fintelligence-Pages/releases/tag/v2.1.0) · [仓库](https://github.com/yuxuan6426/Q-Fintelligence-Pages)  
-  接入天衍量子计算云的金融分析与多 Agent 协作软件，已打包 Windows 安装包 `v2.1.0` 并附带 SHA-256 校验。
+- **[永联实业 AI 入企 · 三门店月结工作台与 Skills](https://github.com/yuxuan6426/molly-psi-bot)** `企业实践` · [茶饮工作台](https://github.com/yuxuan6426/molly-psi-bot) · [烘焙工作台](https://github.com/yuxuan6426/paris-baguette-psi-bot) · [书店工作台](https://github.com/yuxuan6426/fandeng-psi-bot) · [三套 Skills](https://yuxuan6426.github.io/molly-store-psi/)  
+  围绕茶饮（茉莉奶白）、烘焙（巴黎贝甜）和书店（樊登书店）三类实体门店的月结场景，开源 3 套月结 Skills 与 3 个本机对话工作台（Apache-2.0）。用 TypeScript 封装 MCP 工具调用 Python 算账核对工作簿，分别处理同日日报冲突保留原件选版、26 日至 25 日跨月切期、收银与开票去重及疑似错价人工复核，定稿前须经负责人核对账期与版本。
 
 - **[ClipSignal](https://github.com/yuxuan6426/clipsignal)** `外贸 × AI` · [官网](https://yuxuan6426.github.io/clipsignal/) · [核验](https://yuxuan6426.github.io/clipsignal/guide/#proof) · [仓库](https://github.com/yuxuan6426/clipsignal)  
   外贸展会内容与线索整理工具：把企业素材自动编成 22 秒双语可编辑剪映草稿，并从视频号公开评论里整理带原出处的买家线索。
+
+- **[3D 文物展台 & 县城浮世绘](https://github.com/yuxuan6426/relic-digital-pavilion)** `交互与人文` · [3D 展台](https://relic.yuxuan.wiki/) · [寿州窑](https://shouzhou-kiln-interactive.yuxuan.wiki/) · [浮世绘](https://xian.yuxuan.wiki/)  
+  适配展厅触控大屏与手机的 3D 文物展台、寿州窑 78 件文物离线展台，以及收录 427 张人物卡和 12 话竖屏连环画的《县城浮世绘》。
+
+#### 科学计算与开源框架
+
+- **[量融智枢 · LiangRong Nexus](https://github.com/yuxuan6426/liangrong-nexus)** `量子 × 多智能体` · [官网](https://yuxuan6426.github.io/liangrong-nexus/) · [下载 v2.3.0](https://github.com/yuxuan6426/liangrong-nexus/releases/tag/v2.3.0) · [仓库](https://github.com/yuxuan6426/liangrong-nexus)  
+  面向金融组合优化的开源量子-经典混合计算引擎与多智能体工作台（`v2.3.0`，AGPL-3.0）。普通电脑即可离线跑通 8 项实验复现与天衍-287 真机 1,000 条线路（1,024,000 shots）回执统计核对；Web 端与 Windows 桌面端共用同一套 MCP 工具与四角色工作区，内置国内主流大模型、天衍量子云与 Tushare Pro 接入。
+
+- **[生生 · Eve of RSI](https://github.com/yuxuan6426/eve-of-rsi)** `Agent 框架` · [官网](https://yuxuan6426.github.io/eve-of-rsi/) · [仓库](https://github.com/yuxuan6426/eve-of-rsi)  
+  跨 Codex、Claude Code、Antigravity、WorkBuddy 复用的自维护 Agent 技能框架（`v2.0.0`），通过独立运行环境、精简入口文件与可撤回的经验规则库，降低复杂流程换工具时的跑偏概率。
+
+- **[Ansys PyAEDT-MCP](https://github.com/yuxuan6426/pyaedt-mcp)** `开源贡献` · [PR #155](https://github.com/ansys/pyaedt-mcp/pull/155) · [合入 #176](https://github.com/ansys/pyaedt-mcp/pull/176) · [仓库](https://github.com/yuxuan6426/pyaedt-mcp)  
+  给 Ansys 官方电磁仿真 MCP 补上了学生版（AEDT Student）的识别与自动连接，附带 9 项回归测试与双语文档，已通过 PR #176 合进官方 `main`。
 
 - **[热鉴 · Thermal PDE Audit](https://github.com/yuxuan6426/thermal-pde-audit)** `科学计算` · [书生平台](https://discovery.intern-ai.org.cn/scp/skill/456) · [仓库](https://github.com/yuxuan6426/thermal-pde-audit)  
   输入一句一维热传导问题，同时跑解析解、有限差分和国产壁仞 GPU 量子仿真，自动核对守恒与误差（相对 L₂ 误差 10⁻⁴ 量级），获书生国智科探赛双奖。
@@ -28,15 +38,14 @@
 - **[物理仿真与交互实验](https://github.com/yuxuan6426/phy-sim-llm)** `物理仿真` · [1 T 报告](https://yuxuan6426.github.io/electrode-lorentz-1t/) · [电磁实验](https://virtuallab.yuxuan.wiki/) · [杨氏双缝](https://yslit.yuxuan.wiki/)  
   包含 1 T 磁场电极–溶液界面交互报告（MATLAB / Wolfram / Python 互验）、三维电磁粒子实验台（国家级大创）和杨氏双缝仿真（《物理通报》一作论文配套）。
 
-- **[3D 文物展台 & 县城浮世绘](https://github.com/yuxuan6426/relic-digital-pavilion)** `交互与人文` · [3D 展台](https://relic.yuxuan.wiki/) · [寿州窑](https://shouzhou-kiln-interactive.yuxuan.wiki/) · [浮世绘](https://xian.yuxuan.wiki/)  
-  适配展厅触控大屏与手机的 3D 文物展台、寿州窑 78 件文物离线展台，以及收录 427 张人物卡和 12 话竖屏连环画的《县城浮世绘》。
-
 <details>
 <summary><strong>其他开源项目</strong></summary>
 
 #### Agent 写作、发布与日常工具
-- **[Agent Letters](https://github.com/yuxuan6426/agent-letters)**（[网站](https://letters.yuxuan.wiki/) · `v1.1.0`）：用 Astro 7 搭的白底黑字技术专栏，专门让 Coding Agent 把踩坑过程、脱敏复现文件和一句复用提示词整理发布出来，方便后续直接复用。
+- **[asc-bot-forge](https://github.com/yuxuan6426/asc-bot-forge)**（[官网](https://yuxuan6426.github.io/asc-bot-forge/)）：基于 OpenMausBot 的中文 Web 与 Windows 桌面多智能体工作台构建套件，集成国内主流模型接入、ASC 套件封装与 API/MCP 连接器。
+- **[Agent Letters](https://github.com/yuxuan6426/agent-letters)**（[网站](https://letters.yuxuan.wiki/) · `v1.1.0`）：用 Astro 7 搭的白底黑字技术专栏，由人定题、Coding Agent 整理踩坑过程、脱敏复现文件和一句复用提示词并发布。
 - **[ClueTide Botchain](https://github.com/yuxuan6426/cluetide-botchain)**（[演示](https://cluetide.vercel.app/) · `v0.2.0`）：跑在 BOT Chain 主网上的发布确认工具，结合 Safe 多签把评审意见绑定到具体版本和 SHA-256 产物清单，不连钱包也能独立查验回执。
+- **三门店月结 Skills（命令行 / Agent 形态）**：[molly-store-psi](https://github.com/yuxuan6426/molly-store-psi)（[产品页](https://yuxuan6426.github.io/molly-store-psi/)） · [paris-baguette-psi](https://github.com/yuxuan6426/paris-baguette-psi)（[产品页](https://yuxuan6426.github.io/paris-baguette-psi/)） · [fandeng-bookstore-psi](https://github.com/yuxuan6426/fandeng-bookstore-psi)（[产品页](https://yuxuan6426.github.io/fandeng-bookstore-psi/)）
 - **常用 Agent Skills**：[veriharness](https://github.com/yuxuan6426/veriharness)（对比多路 Agent 结果并核查分歧） · [no-negative-echo](https://github.com/yuxuan6426/no-negative-echo)（精简结果导向表达规范） · [portable-skill-creator](https://github.com/yuxuan6426/portable-skill-creator)（双语 Skill 打包与依赖检查） · [pwsh-ssh-bridge](https://github.com/yuxuan6426/pwsh-ssh-bridge)（用 PowerShell/SSH 操作 Linux 服务器） · [yunfu-mcp-windows](https://github.com/yuxuan6426/yunfu-mcp-windows)（云蝠 MCP 的 Windows 安装脚本）
 - **音视频与文献工具**：[douyin-agent](https://github.com/yuxuan6426/douyin-agent)（抖音/B 站等音视频转写与要点整理） · [jianying-draft-collab](https://github.com/yuxuan6426/jianying-draft-collab)（生成可编辑的剪映专业版草稿与配乐混音） · [teaching-experiment-video](https://github.com/yuxuan6426/teaching-experiment-video)（从实拍实验录像生成教学短片） · [aufe-literature](https://github.com/yuxuan6426/aufe-literature)（高校文献检索、PDF 阅读整理与引文核对）
 
@@ -46,6 +55,7 @@
 - **MPMS 磁测处理与 Origin 绘图**：[origin-magnetometry-codex-skills](https://github.com/yuxuan6426/origin-magnetometry-codex-skills)（本地 Codex + Origin MCP） · [origin-magnetometry-work-skills](https://github.com/yuxuan6426/origin-magnetometry-work-skills)（ChatGPT Work 云端版）
 - **[南行 · Nanxing AIV](https://github.com/yuxuan6426/nanxing-aiv)**（[论文 PDF](https://github.com/yuxuan6426/nanxing-aiv/blob/main/build/paper/main.pdf)）：结合误差传播评估 AI 辅助学习的真实增量（Math Hackathon 2026 最佳创意奖）。
 - **EdgeInfer-Optimizer**（[项目说明](https://www.yuxuan.wiki/introduce#case-edgeinfer)）：基于 ONNX Runtime / DirectML 的端侧混合精度推理优化，延迟降低 37.8% 以上、吞吐提升至 3.02 倍（2025 安徽揭榜挂帅省级一等奖）。
+- **[阈值 · THE THRESHOLD](https://github.com/yuxuan6426/threshold-cockpit)**（[套件源码](https://github.com/yuxuan6426/threshold-intel-suite)）：第五元素 AI × 数据创新赛（杭州）公共数据情报分析与静态展示作品（持续维护中）。
 
 #### 物理课程资料与刷题工具
 - **[普通物理实验](https://github.com/yuxuan6426/general-physics-lab)**（[在线文库](https://yuxuan6426.github.io/general-physics-lab/) · `v0.1.0`）：整理了四门课程的 45 份实验报告，配 Python/Jupyter 与 Wolfram 两套计算笔记本和虚拟实验。
