@@ -1,8 +1,8 @@
 {
   "yuxuan6426/CircuitDrill": {
-    "added": 15717,
-    "deleted": 376,
-    "oid": "1bc499f3a8dba224702a0d524b50661682f464a6"
+    "added": 19657,
+    "deleted": 478,
+    "oid": "86d65da4c71576fef3b569aaaaf4e2e681ddd8aa"
   },
   "yuxuan6426/CountyUkiyoe": {
     "added": 333267,
@@ -30,19 +30,19 @@
     "oid": "8bf57c5b3536de72602ae7d5c47b5c03038d5637"
   },
   "yuxuan6426/MechanicsDrill": {
-    "added": 9570,
-    "deleted": 21,
-    "oid": "928cdd842d2ab3ab32ceccefdecb8c1fa0acfe88"
+    "added": 12544,
+    "deleted": 83,
+    "oid": "a3f2d85575124572a224986685405bb50ec71f40"
   },
   "yuxuan6426/OpticsDrill": {
-    "added": 16548,
-    "deleted": 974,
-    "oid": "faea64966b48ebe302d2871153e5b5a69774f226"
+    "added": 20743,
+    "deleted": 1048,
+    "oid": "5e25dafcd7aab6779ec09c8ddf846d3e4895ddbd"
   },
   "yuxuan6426/PhysDrill": {
-    "added": 15864,
-    "deleted": 1320,
-    "oid": "11107350f73f088305f1881619d847162b210c0c"
+    "added": 20666,
+    "deleted": 1416,
+    "oid": "763f4402ab1913afa8d762f6fcef596d8bbbf263"
   },
   "yuxuan6426/agent-letters": {
     "added": 0,
@@ -60,9 +60,9 @@
     "oid": "aea1cbc3fc473cdd92617986c8cffaebac5c5a68"
   },
   "yuxuan6426/aufe-literature": {
-    "added": 3315,
-    "deleted": 393,
-    "oid": "e051e418234d84838e2d240fa1332a92d148e240"
+    "added": 5972,
+    "deleted": 1019,
+    "oid": "b1ef2b7e27ba007e4473a9034d57aa50c26a3357"
   },
   "yuxuan6426/blockchain-first-step": {
     "added": 4031,
@@ -70,14 +70,19 @@
     "oid": "a317cd8a2cd7b11e58f423e74354480f087b2f28"
   },
   "yuxuan6426/clipsignal": {
-    "added": 1161,
-    "deleted": 62,
-    "oid": "80fe2b7579bac3a2e1fb061846de14df0a15a228"
+    "added": 2863,
+    "deleted": 99,
+    "oid": "d890b9a48044722352b93276abdd6082b611bd98"
   },
   "yuxuan6426/cluetide-botchain": {
     "added": 38436,
     "deleted": 1920,
     "oid": "8a01365efb465621e16edb82a17974b662354365"
+  },
+  "yuxuan6426/detour-atlas": {
+    "added": 1098,
+    "deleted": 0,
+    "oid": "f67fe18528a3964316f0483292ff27332869fa08"
   },
   "yuxuan6426/douyin-agent": {
     "added": 17699,
@@ -85,9 +90,9 @@
     "oid": "3cb4303e3e843ef6127675c0b43da22a3f906599"
   },
   "yuxuan6426/electrode-lorentz-1t": {
-    "added": 0,
-    "deleted": 0,
-    "oid": "1b94b13f839e1b66a9be55eec596f1a6e08340f3"
+    "added": 1478,
+    "deleted": 53,
+    "oid": "c5e95f9c96f8710b853b7510388d394ae0bb2c92"
   },
   "yuxuan6426/eve-of-rsi": {
     "added": 0,
@@ -160,14 +165,14 @@
     "oid": "f0bab19748704637f9240b78fb23a2a969a0f20e"
   },
   "yuxuan6426/origin-magnetometry-codex-skills": {
-    "added": 127650,
-    "deleted": 1914,
-    "oid": "ebfa1f794fdc748f6a51d9b278e32853e43c5a0f"
+    "added": 130225,
+    "deleted": 2557,
+    "oid": "60bf3c3545f697b2af3b4cdacf4010a129f0b16d"
   },
   "yuxuan6426/origin-magnetometry-work-skills": {
-    "added": 1440,
-    "deleted": 64,
-    "oid": "71deac1f6c3054e1a25601dedd07eb393dd6733f"
+    "added": 3122,
+    "deleted": 98,
+    "oid": "5f2069cb03eefe9191a1e31ce709f2dd8804dae8"
   },
   "yuxuan6426/paris-baguette-psi": {
     "added": 0,
@@ -180,9 +185,9 @@
     "oid": "a69b3d72a476e48d7f95b46e4ebc2a2e090e496b"
   },
   "yuxuan6426/phy-sim-llm": {
-    "added": 149334,
-    "deleted": 523,
-    "oid": "6a4ad97e9fc0c7f8ea5097a267e5bdfade616bfa"
+    "added": 151210,
+    "deleted": 570,
+    "oid": "c0524053a0784885b4e1a1de2ea4678549f2a993"
   },
   "yuxuan6426/portable-skill-creator": {
     "added": 1286,
@@ -205,9 +210,9 @@
     "oid": "3542d7ddee83d79cb8b8ff5e6f356d768afc3a12"
   },
   "yuxuan6426/shouzhou-kiln-interactive": {
-    "added": 0,
-    "deleted": 0,
-    "oid": "7ab4284c3776912f74eb86ab7781dffb6c035d30"
+    "added": 1667,
+    "deleted": 12,
+    "oid": "f7e231924919cb75a5ef7fd4fee9f4cf891024d4"
   },
   "yuxuan6426/teaching-experiment-video": {
     "added": 3430,
@@ -245,8 +250,8 @@
     "oid": "af9f520e5813904987e718b28281e5d699d17142"
   },
   "yuxuan6426/yuxuan6426": {
-    "added": 460,
-    "deleted": 346,
-    "oid": "dba525f95d4fcdd90343489d5919f99cf33f84a8"
+    "added": 498,
+    "deleted": 395,
+    "oid": "dbf2e37c24e85dc1c469048f3c86fd1b1df2fe32"
   }
 }
