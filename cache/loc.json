@@ -1,28 +1,28 @@
 {
   "yuxuan6426/CircuitDrill": {
-    "added": 19657,
-    "deleted": 478,
-    "oid": "86d65da4c71576fef3b569aaaaf4e2e681ddd8aa"
+    "added": 19702,
+    "deleted": 2139,
+    "oid": "4e1cf15e92b9a664600810c39f8fd186c0ff3956"
   },
   "yuxuan6426/CountyUkiyoe": {
-    "added": 333267,
-    "deleted": 2,
-    "oid": "9381df98c86e96ff61c532198a4b577e960995db"
+    "added": 334698,
+    "deleted": 74,
+    "oid": "80ead39ea191c8fe49878a00e22592d8e9f07d16"
   },
   "yuxuan6426/CountyUkiyoe-Comics": {
-    "added": 0,
-    "deleted": 0,
-    "oid": "3bbda0ad8a6592435cf766ddb7d609cd0542cd18"
+    "added": 2676,
+    "deleted": 183,
+    "oid": "40af5da30e8cb2d9165a2caa2efbfa856f6420dd"
   },
   "yuxuan6426/CountyUkiyoe-Play": {
-    "added": 1595,
-    "deleted": 208,
-    "oid": "d9f3dddd2d1772c0cccd28934d75ac21325d5431"
+    "added": 3017,
+    "deleted": 318,
+    "oid": "31f0c305a586f0401cd88beba941b571ac920b77"
   },
   "yuxuan6426/CountyUkiyoe-Quiz": {
-    "added": 2414,
-    "deleted": 12,
-    "oid": "dc25058b8b729f52daab4ae23b7c2f9b44719b66"
+    "added": 4371,
+    "deleted": 132,
+    "oid": "13d66b19832cfdf3bbf399be0fba88da8fe00ebe"
   },
   "yuxuan6426/ElectromagnetismDrill": {
     "added": 9671,
@@ -30,19 +30,19 @@
     "oid": "8bf57c5b3536de72602ae7d5c47b5c03038d5637"
   },
   "yuxuan6426/MechanicsDrill": {
-    "added": 12544,
-    "deleted": 83,
-    "oid": "a3f2d85575124572a224986685405bb50ec71f40"
+    "added": 12572,
+    "deleted": 1451,
+    "oid": "d33ed2a01f7ae0eb00b7cffef84c542dced62cec"
   },
   "yuxuan6426/OpticsDrill": {
-    "added": 20743,
-    "deleted": 1048,
-    "oid": "5e25dafcd7aab6779ec09c8ddf846d3e4895ddbd"
+    "added": 20817,
+    "deleted": 3039,
+    "oid": "b5405fe3a101ef3dcb446dcecd16f8bbcacc1125"
   },
   "yuxuan6426/PhysDrill": {
-    "added": 20666,
-    "deleted": 1416,
-    "oid": "763f4402ab1913afa8d762f6fcef596d8bbbf263"
+    "added": 20702,
+    "deleted": 3554,
+    "oid": "37663530ef1f7f5413aa94ab0076ef47f2c1afcb"
   },
   "yuxuan6426/agent-letters": {
     "added": 0,
@@ -50,9 +50,9 @@
     "oid": "7d9841e9935dd52956659cf8b11d5d305e131190"
   },
   "yuxuan6426/anhui-rural-survey": {
-    "added": 87144,
-    "deleted": 5292,
-    "oid": "63e6b34f72f1f901c893091224aa3ca8b667d547"
+    "added": 88318,
+    "deleted": 5387,
+    "oid": "5deb5b23936fc695fdc5651a062b1338cc31bf03"
   },
   "yuxuan6426/asc-bot-forge": {
     "added": 0,
@@ -60,24 +60,24 @@
     "oid": "aea1cbc3fc473cdd92617986c8cffaebac5c5a68"
   },
   "yuxuan6426/aufe-literature": {
-    "added": 5972,
-    "deleted": 1019,
-    "oid": "b1ef2b7e27ba007e4473a9034d57aa50c26a3357"
+    "added": 6075,
+    "deleted": 1928,
+    "oid": "caae4d0a9996289aaa022b673b9cb99e40941a78"
   },
   "yuxuan6426/blockchain-first-step": {
-    "added": 4031,
-    "deleted": 2,
-    "oid": "a317cd8a2cd7b11e58f423e74354480f087b2f28"
+    "added": 7930,
+    "deleted": 553,
+    "oid": "77d0b2fb18f8e6ec633161402c77aed067a8cda1"
   },
   "yuxuan6426/clipsignal": {
-    "added": 2863,
-    "deleted": 99,
-    "oid": "d890b9a48044722352b93276abdd6082b611bd98"
+    "added": 2966,
+    "deleted": 1023,
+    "oid": "b531fb4364cf22f872200727d2fd63d7fbb83de2"
   },
   "yuxuan6426/cluetide-botchain": {
-    "added": 38436,
-    "deleted": 1920,
-    "oid": "8a01365efb465621e16edb82a17974b662354365"
+    "added": 39718,
+    "deleted": 2877,
+    "oid": "8eb1e703cc73c8b1f5ae016d30e86da7a704aecb"
   },
   "yuxuan6426/detour-atlas": {
     "added": 1098,
@@ -85,14 +85,14 @@
     "oid": "f67fe18528a3964316f0483292ff27332869fa08"
   },
   "yuxuan6426/douyin-agent": {
-    "added": 17699,
-    "deleted": 5304,
-    "oid": "3cb4303e3e843ef6127675c0b43da22a3f906599"
+    "added": 19246,
+    "deleted": 5345,
+    "oid": "46721032b38e8ddb0d0d2281be48d73ffc891b1f"
   },
   "yuxuan6426/electrode-lorentz-1t": {
-    "added": 1478,
-    "deleted": 53,
-    "oid": "c5e95f9c96f8710b853b7510388d394ae0bb2c92"
+    "added": 1531,
+    "deleted": 637,
+    "oid": "4d90d7fe89282a16e6aaab295cfe691de70a7c46"
   },
   "yuxuan6426/eve-of-rsi": {
     "added": 0,
@@ -110,9 +110,9 @@
     "oid": "a9634b6e6f6fe18f70c226018b7b8890737594e4"
   },
   "yuxuan6426/general-physics-lab": {
-    "added": 2208096,
-    "deleted": 30010,
-    "oid": "99e3f1a38bef292c2256cd171bb5d6f9d8adaf93"
+    "added": 2208973,
+    "deleted": 30046,
+    "oid": "1c60945685c18eeb55ee2db9024dacbb8125ed4a"
   },
   "yuxuan6426/huguang-huixin": {
     "added": 103,
@@ -120,14 +120,14 @@
     "oid": "246c91d2cccd98b2134d6727295425eadb3b237c"
   },
   "yuxuan6426/jianying-draft-collab": {
-    "added": 33043,
-    "deleted": 8,
-    "oid": "d57594f4a214d18a603d9546d6c3a42a7f1b7b09"
+    "added": 34520,
+    "deleted": 141,
+    "oid": "3c83497b00129c827ada8cfe94dade66a5c60776"
   },
   "yuxuan6426/labor-edu-forge": {
-    "added": 13258,
-    "deleted": 744,
-    "oid": "052e04d4beaf4dc8909c784beabb27bb7a4ea42f"
+    "added": 15378,
+    "deleted": 3797,
+    "oid": "5ba1f7c98ef8677ee5152ce6a36c976d7928edbf"
   },
   "yuxuan6426/liangrong-nexus": {
     "added": 0,
@@ -135,9 +135,9 @@
     "oid": "8f807d967233a2c7924f0110fa1da20c919610c2"
   },
   "yuxuan6426/litz-wire-research": {
-    "added": 1284845,
-    "deleted": 14,
-    "oid": "e388eb9c9eb45fc0bf2ff1ecbb1d7537faedf83b"
+    "added": 1286130,
+    "deleted": 173,
+    "oid": "00139be7e11afd6677fc18958a6d63371c5b2b53"
   },
   "yuxuan6426/litz-wire-research-archive-20261030-003257": {
     "added": 2225960,
@@ -160,19 +160,19 @@
     "oid": "9bc55b2a5ca47831116aa80322ab717655531897"
   },
   "yuxuan6426/no-negative-echo": {
-    "added": 3585,
-    "deleted": 520,
-    "oid": "f0bab19748704637f9240b78fb23a2a969a0f20e"
+    "added": 4965,
+    "deleted": 613,
+    "oid": "8c14c71e9a3d3a61d67f8694ad5bd9595e93214e"
   },
   "yuxuan6426/origin-magnetometry-codex-skills": {
-    "added": 130225,
-    "deleted": 2557,
-    "oid": "60bf3c3545f697b2af3b4cdacf4010a129f0b16d"
+    "added": 130251,
+    "deleted": 3515,
+    "oid": "0b77c93550ddc4f5984052315ea87e8e400416aa"
   },
   "yuxuan6426/origin-magnetometry-work-skills": {
-    "added": 3122,
-    "deleted": 98,
-    "oid": "5f2069cb03eefe9191a1e31ce709f2dd8804dae8"
+    "added": 3144,
+    "deleted": 946,
+    "oid": "04d1c09076bda1b30d5145739c66f25f0214444b"
   },
   "yuxuan6426/paris-baguette-psi": {
     "added": 0,
@@ -185,73 +185,73 @@
     "oid": "a69b3d72a476e48d7f95b46e4ebc2a2e090e496b"
   },
   "yuxuan6426/phy-sim-llm": {
-    "added": 151210,
-    "deleted": 570,
-    "oid": "c0524053a0784885b4e1a1de2ea4678549f2a993"
+    "added": 151287,
+    "deleted": 1509,
+    "oid": "396d4e63d17b821ae407f50259b3f9e8158f6c88"
   },
   "yuxuan6426/portable-skill-creator": {
-    "added": 1286,
-    "deleted": 0,
-    "oid": "5e0a5ee368845e484b8c01e9d77316a94b0b49e9"
+    "added": 2541,
+    "deleted": 44,
+    "oid": "0dae19278c976dc608e4e1f86444982a3264e378"
   },
   "yuxuan6426/pwsh-ssh-bridge": {
-    "added": 3136,
-    "deleted": 0,
-    "oid": "bddb1f8caeddd93ddf22beec160e9450fc629461"
+    "added": 4199,
+    "deleted": 27,
+    "oid": "8639739bd875a5e0be988e0065d056e619d52692"
   },
   "yuxuan6426/pyaedt-mcp": {
-    "added": 0,
-    "deleted": 0,
-    "oid": "5f051bf977154a887ee2c6817e30a0f4fcf32fd0"
+    "added": 1556,
+    "deleted": 59,
+    "oid": "ff5cdff718a7aae2f85c1aa4cabc8659e99cc793"
   },
   "yuxuan6426/relic-digital-pavilion": {
-    "added": 8029,
-    "deleted": 0,
-    "oid": "3542d7ddee83d79cb8b8ff5e6f356d768afc3a12"
+    "added": 9120,
+    "deleted": 27,
+    "oid": "a1327d769af65fca9920b1929f75d07af3246684"
   },
   "yuxuan6426/shouzhou-kiln-interactive": {
-    "added": 1667,
-    "deleted": 12,
-    "oid": "f7e231924919cb75a5ef7fd4fee9f4cf891024d4"
+    "added": 1723,
+    "deleted": 619,
+    "oid": "e9449acf652236112ee7a5027865dc42e714fd72"
   },
   "yuxuan6426/teaching-experiment-video": {
-    "added": 3430,
-    "deleted": 17,
-    "oid": "07850f8450932b54b4166f7bb2d2c512ea19ab6c"
+    "added": 4886,
+    "deleted": 24,
+    "oid": "e6bcd859d4dd42ea3b37517bd864e70572fd534a"
   },
   "yuxuan6426/thermal-pde-audit": {
-    "added": 89302,
-    "deleted": 713,
-    "oid": "9a92e073937d1594f99618baaea19f70767d35e6"
+    "added": 90310,
+    "deleted": 735,
+    "oid": "bd552e07e790f461c59c8bacf8f7074b26be0cfc"
   },
   "yuxuan6426/threshold-cockpit": {
-    "added": 307,
-    "deleted": 10,
-    "oid": "a7e792febf73293891fdf1ee2cf5070954edc342"
+    "added": 2229,
+    "deleted": 199,
+    "oid": "2f91de4bc52b3195d8c5bfb05d62ddaf218e6940"
   },
   "yuxuan6426/threshold-deck": {
-    "added": 0,
-    "deleted": 0,
-    "oid": "37334f9c73200dbc9a398e396b269a32a74b54a0"
+    "added": 1164,
+    "deleted": 157,
+    "oid": "c91b4a3977be3bab6fd13e3803210df641749b7e"
   },
   "yuxuan6426/threshold-intel-suite": {
-    "added": 644,
-    "deleted": 2,
-    "oid": "5db983646b5a77e7d9391ece48276f2616f4dde0"
+    "added": 3763,
+    "deleted": 1108,
+    "oid": "3392eb01ebb37a3c5e629b0ae0c11b0fe51cc794"
   },
   "yuxuan6426/veriharness": {
-    "added": 0,
-    "deleted": 0,
-    "oid": "0f10db9818920f8d79641b23d9311c4877f67702"
+    "added": 1833,
+    "deleted": 41,
+    "oid": "d939867a0cb23f5a7aa668ef1a095eef045bcda0"
   },
   "yuxuan6426/yunfu-mcp-windows": {
-    "added": 189,
-    "deleted": 40,
-    "oid": "af9f520e5813904987e718b28281e5d699d17142"
+    "added": 1543,
+    "deleted": 79,
+    "oid": "586544427ecbbe7bb57ebd38f0c904068e9a23c9"
   },
   "yuxuan6426/yuxuan6426": {
-    "added": 498,
-    "deleted": 395,
-    "oid": "dbf2e37c24e85dc1c469048f3c86fd1b1df2fe32"
+    "added": 565,
+    "deleted": 453,
+    "oid": "e83adf6da23ee9b16f4cfb82ae0087ba2b9668bc"
   }
 }
