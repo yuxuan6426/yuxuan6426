@@ -24,6 +24,11 @@
     "deleted": 132,
     "oid": "13d66b19832cfdf3bbf399be0fba88da8fe00ebe"
   },
+  "yuxuan6426/EdgeInfer-Optimizer": {
+    "added": 9966,
+    "deleted": 154,
+    "oid": "6513803fd654fa3596a63e1cad76c405855315df"
+  },
   "yuxuan6426/ElectromagnetismDrill": {
     "added": 9671,
     "deleted": 1,
@@ -204,6 +209,11 @@
     "deleted": 59,
     "oid": "ff5cdff718a7aae2f85c1aa4cabc8659e99cc793"
   },
+  "yuxuan6426/q-its-studio": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "627efef9fa3ab2f12c1c3eb83f031a1749f7753c"
+  },
   "yuxuan6426/relic-digital-pavilion": {
     "added": 9120,
     "deleted": 27,
@@ -250,8 +260,8 @@
     "oid": "586544427ecbbe7bb57ebd38f0c904068e9a23c9"
   },
   "yuxuan6426/yuxuan6426": {
-    "added": 708,
-    "deleted": 592,
-    "oid": "d93fe91691f8d85f636a3af5ac2f7da930a1f12c"
+    "added": 757,
+    "deleted": 637,
+    "oid": "394b13104181702ad56f786c6f1cff809af9dda7"
   }
 }
