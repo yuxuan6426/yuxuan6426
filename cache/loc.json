@@ -52,7 +52,7 @@
   "yuxuan6426/agent-letters": {
     "added": 0,
     "deleted": 0,
-    "oid": "7d9841e9935dd52956659cf8b11d5d305e131190"
+    "oid": "07a605db6d6e32622fd3236c8f8c0d6f8dfd6033"
   },
   "yuxuan6426/anhui-rural-survey": {
     "added": 88318,
@@ -124,6 +124,11 @@
     "deleted": 19,
     "oid": "246c91d2cccd98b2134d6727295425eadb3b237c"
   },
+  "yuxuan6426/inkstone-compute": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "ddcecd4cee73ddc00270d2493b48f9cbe09a5ac9"
+  },
   "yuxuan6426/jianying-draft-collab": {
     "added": 34520,
     "deleted": 141,
@@ -148,6 +153,16 @@
     "added": 2225960,
     "deleted": 930811,
     "oid": "33e7e3b761a53bebc1dfcfcb7365dc9d377c119c"
+  },
+  "yuxuan6426/moark-compute": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "0ddd85f302d3e8f5e86dfb7a8eeda8d6dd31ce02"
+  },
+  "yuxuan6426/modelscope-compute": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "8df2fe516d43067ed51d2de23790bedceff2e2ad"
   },
   "yuxuan6426/molly-psi-bot": {
     "added": 0,
@@ -254,14 +269,24 @@
     "deleted": 41,
     "oid": "d939867a0cb23f5a7aa668ef1a095eef045bcda0"
   },
+  "yuxuan6426/wish-llm-train": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "8e229ae940e3cbf48ccc9a854c7d8bcb8a6a8c0e"
+  },
+  "yuxuan6426/yuanbao-citecheck": {
+    "added": 442,
+    "deleted": 0,
+    "oid": "e45ee935e40a2a648a4377b37ea5a5f59435401c"
+  },
   "yuxuan6426/yunfu-mcp-windows": {
     "added": 1543,
     "deleted": 79,
     "oid": "586544427ecbbe7bb57ebd38f0c904068e9a23c9"
   },
   "yuxuan6426/yuxuan6426": {
-    "added": 808,
-    "deleted": 674,
-    "oid": "ceaac96b5349786a34260b3056747a58118ca1db"
+    "added": 833,
+    "deleted": 695,
+    "oid": "8f6c23a62afe9c0473dcdf57eb110a0c8aea1675"
   }
 }
