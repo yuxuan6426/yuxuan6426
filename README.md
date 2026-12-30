@@ -27,7 +27,7 @@
   面向金融组合优化的开源量子-经典混合计算引擎与多智能体工作台（`v2.3.0`，AGPL-3.0）。普通电脑即可离线跑通 8 项实验复现与天衍-287 真机 1,000 条线路（1,024,000 shots）回执统计核对；Web 端与 Windows 桌面端共用同一套 MCP 工具与四角色工作区，内置国内主流大模型、天衍量子云与 Tushare Pro 接入。
 
 - **[生生 · Eve of RSI](https://github.com/yuxuan6426/eve-of-rsi)** `Agent 框架` · [官网](https://yuxuan6426.github.io/eve-of-rsi/) · [仓库](https://github.com/yuxuan6426/eve-of-rsi)  
-  跨 Codex、Claude Code、Antigravity、WorkBuddy 复用的自维护 Agent 技能框架（`v2.1.0`），通过独立运行环境、精简薄入口、三宿主壳层自愈 Hook、无损历史压缩与 16 细胞参考工作区，降低复杂流程换工具时的跑偏概率。
+  跨 Codex、Claude Code、Antigravity、WorkBuddy 复用的自维护 Agent 技能框架（`v2.2.0`），通过独立运行环境、精简薄入口、三宿主壳层自愈 Hook、版本化契约端口与工作区 DAG 门禁、无损历史压缩与 16 细胞参考工作区，降低复杂流程换工具时的跑偏概率。
 
 - **[Ansys PyAEDT-MCP](https://github.com/yuxuan6426/pyaedt-mcp)** `开源贡献` · [PR #155](https://github.com/ansys/pyaedt-mcp/pull/155) · [合入 #176](https://github.com/ansys/pyaedt-mcp/pull/176) · [仓库](https://github.com/yuxuan6426/pyaedt-mcp)  
   给 Ansys 官方电磁仿真 MCP 补上了学生版（AEDT Student）的识别与自动连接，附带 9 项回归测试与双语文档，已通过 PR #176 合进官方 `main`。
