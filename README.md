@@ -27,7 +27,7 @@
   面向金融组合优化的开源量子-经典混合计算引擎与多智能体工作台（`v2.3.0`，AGPL-3.0）。普通电脑即可离线跑通 8 项实验复现与天衍-287 真机 1,000 条线路（1,024,000 shots）回执统计核对；Web 端与 Windows 桌面端共用同一套 MCP 工具与四角色工作区，内置国内主流大模型、天衍量子云与 Tushare Pro 接入。
 
 - **[生生 · Eve of RSI](https://github.com/yuxuan6426/eve-of-rsi)** `Agent 框架` · [官网](https://yuxuan6426.github.io/eve-of-rsi/) · [仓库](https://github.com/yuxuan6426/eve-of-rsi)  
-  跨 Codex、Claude Code、Antigravity、WorkBuddy 复用的自维护 Agent 技能框架（`v2.0.0`），通过独立运行环境、精简入口文件与可撤回的经验规则库，降低复杂流程换工具时的跑偏概率。
+  跨 Codex、Claude Code、Antigravity、WorkBuddy 复用的自维护 Agent 技能框架（`v2.1.0`），通过独立运行环境、精简薄入口、三宿主壳层自愈 Hook、无损历史压缩与 16 细胞参考工作区，降低复杂流程换工具时的跑偏概率。
 
 - **[Ansys PyAEDT-MCP](https://github.com/yuxuan6426/pyaedt-mcp)** `开源贡献` · [PR #155](https://github.com/ansys/pyaedt-mcp/pull/155) · [合入 #176](https://github.com/ansys/pyaedt-mcp/pull/176) · [仓库](https://github.com/yuxuan6426/pyaedt-mcp)  
   给 Ansys 官方电磁仿真 MCP 补上了学生版（AEDT Student）的识别与自动连接，附带 9 项回归测试与双语文档，已通过 PR #176 合进官方 `main`。
@@ -46,7 +46,7 @@
 - **[Agent Letters](https://github.com/yuxuan6426/agent-letters)**（[网站](https://letters.yuxuan.wiki/) · `v1.1.0`）：用 Astro 7 搭的白底黑字技术专栏，由人定题、Coding Agent 整理踩坑过程、脱敏复现文件和一句复用提示词并发布。
 - **[ClueTide Botchain](https://github.com/yuxuan6426/cluetide-botchain)**（[演示](https://cluetide.vercel.app/) · `v0.2.0`）：跑在 BOT Chain 主网上的发布确认工具，结合 Safe 多签把评审意见绑定到具体版本和 SHA-256 产物清单，不连钱包也能独立查验回执。
 - **三门店月结 Skills（命令行 / Agent 形态）**：[molly-store-psi](https://github.com/yuxuan6426/molly-store-psi)（[产品页](https://yuxuan6426.github.io/molly-store-psi/)） · [paris-baguette-psi](https://github.com/yuxuan6426/paris-baguette-psi)（[产品页](https://yuxuan6426.github.io/paris-baguette-psi/)） · [fandeng-bookstore-psi](https://github.com/yuxuan6426/fandeng-bookstore-psi)（[产品页](https://yuxuan6426.github.io/fandeng-bookstore-psi/)）
-- **常用 Agent Skills**：[veriharness](https://github.com/yuxuan6426/veriharness)（对比多路 Agent 结果并核查分歧） · [no-negative-echo](https://github.com/yuxuan6426/no-negative-echo)（精简结果导向表达规范） · [portable-skill-creator](https://github.com/yuxuan6426/portable-skill-creator)（双语 Skill 打包与依赖检查） · [pwsh-ssh-bridge](https://github.com/yuxuan6426/pwsh-ssh-bridge)（用 PowerShell/SSH 操作 Linux 服务器） · [yunfu-mcp-windows](https://github.com/yuxuan6426/yunfu-mcp-windows)（云蝠 MCP 的 Windows 安装脚本）
+- **常用 Agent Skills**：[veriharness](https://github.com/yuxuan6426/veriharness)（对比多路 Agent 结果并核查分歧） · [no-negative-echo](https://github.com/yuxuan6426/no-negative-echo)（精简结果导向表达规范） · [portable-skill-creator](https://github.com/yuxuan6426/portable-skill-creator)（早期原型，已由生生 · Eve of RSI 全面接替） · [pwsh-ssh-bridge](https://github.com/yuxuan6426/pwsh-ssh-bridge)（用 PowerShell/SSH 操作 Linux 服务器） · [yunfu-mcp-windows](https://github.com/yuxuan6426/yunfu-mcp-windows)（云蝠 MCP 的 Windows 安装脚本）
 - **音视频与文献工具**：[douyin-agent](https://github.com/yuxuan6426/douyin-agent)（抖音/B 站等音视频转写与要点整理） · [jianying-draft-collab](https://github.com/yuxuan6426/jianying-draft-collab)（生成可编辑的剪映专业版草稿与配乐混音） · [teaching-experiment-video](https://github.com/yuxuan6426/teaching-experiment-video)（从实拍实验录像生成教学短片） · [aufe-literature](https://github.com/yuxuan6426/aufe-literature)（高校文献检索、PDF 阅读整理与引文核对）
 
 #### 物理计算与竞赛项目
