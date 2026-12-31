@@ -29,6 +29,9 @@
 - **[生生 · Eve of RSI](https://github.com/yuxuan6426/eve-of-rsi)** `Agent 框架` · [官网](https://yuxuan6426.github.io/eve-of-rsi/) · [发布 v2.2.1](https://github.com/yuxuan6426/eve-of-rsi/releases/tag/v2.2.1) · [仓库](https://github.com/yuxuan6426/eve-of-rsi)  
   跨 Codex、Claude Code、Antigravity、WorkBuddy 复用的自维护 Agent 技能框架（协议系列 `ASC 2.0`，当前发行版 `v2.2.1`），通过独立运行环境、极简薄入口、三宿主壳层自愈 Hook、版本化契约端口与工作区零三角 DAG 门禁、无损历史压缩与 17 细胞参考工作区，降低复杂流程换工具时的跑偏概率。
 
+- **[Q-ITS · 量子电路编排与实证导学台](https://github.com/yuxuan6426/q-its-studio)** `量子 × 交互导学` · [在线编排台](https://qits.yuxuan.wiki/#play) · [产品页](https://yuxuan6426.github.io/q-its-studio/) · [发布 v2.0.0](https://github.com/yuxuan6426/q-its-studio/releases/tag/v2.0.0) · [仓库](https://github.com/yuxuan6426/q-its-studio)  
+  零密钥、离线优先的 1–6 轨浏览器量子电路编排与实证导学台（`v2.0.0`，Apache-2.0，2025 中国青年揭榜挂帅国家级优胜奖延续定稿）。提供逐拍相位演化、任意测量基切换、拆门试听、AI 助教逐轮改稿本地物理核验、天衍 176 超导真机可复算原始档案（含单文件 HTML 导出）及 `AGENTS.md` / `llms.txt` / `qits.edit.2` 离线复用套件。
+
 - **[Ansys PyAEDT-MCP](https://github.com/yuxuan6426/pyaedt-mcp)** `开源贡献` · [PR #155](https://github.com/ansys/pyaedt-mcp/pull/155) · [合入 #176](https://github.com/ansys/pyaedt-mcp/pull/176) · [仓库](https://github.com/yuxuan6426/pyaedt-mcp)  
   给 Ansys 官方电磁仿真 MCP 补上了学生版（AEDT Student）的识别与自动连接，附带 9 项回归测试与双语文档，已通过 PR #176 合进官方 `main`。
 
