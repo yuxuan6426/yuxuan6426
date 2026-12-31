@@ -19,15 +19,15 @@
   外贸展会内容与线索整理工具：把企业素材自动编成 22 秒双语可编辑剪映草稿，并从视频号公开评论里整理带原出处的买家线索。
 
 - **[3D 文物展台 & 县城浮世绘](https://github.com/yuxuan6426/relic-digital-pavilion)** `交互与人文` · [3D 展台](https://relic.yuxuan.wiki/) · [寿州窑](https://shouzhou-kiln-interactive.yuxuan.wiki/) · [浮世绘](https://xian.yuxuan.wiki/)  
-  适配展厅触控大屏与手机的 3D 文物展台、寿州窑 78 件文物离线展台，以及收录 427 张人物卡和 12 话竖屏连环画的《县城浮世绘》。
+  适配展厅触控大屏与手机的 3D 文物展台、寿州窑 78 件文物离线展台，以及收录 427 张人物卡和四季 28 话（304 幅）竖屏连环画的《县城浮世绘》。
 
 #### 科学计算与开源框架
 
 - **[量融智枢 · LiangRong Nexus](https://github.com/yuxuan6426/liangrong-nexus)** `量子 × 多智能体` · [官网](https://yuxuan6426.github.io/liangrong-nexus/) · [下载 v2.3.0](https://github.com/yuxuan6426/liangrong-nexus/releases/tag/v2.3.0) · [仓库](https://github.com/yuxuan6426/liangrong-nexus)  
   面向金融组合优化的开源量子-经典混合计算引擎与多智能体工作台（`v2.3.0`，AGPL-3.0）。普通电脑即可离线跑通 8 项实验复现与天衍-287 真机 1,000 条线路（1,024,000 shots）回执统计核对；Web 端与 Windows 桌面端共用同一套 MCP 工具与四角色工作区，内置国内主流大模型、天衍量子云与 Tushare Pro 接入。
 
-- **[生生 · Eve of RSI](https://github.com/yuxuan6426/eve-of-rsi)** `Agent 框架` · [官网](https://yuxuan6426.github.io/eve-of-rsi/) · [仓库](https://github.com/yuxuan6426/eve-of-rsi)  
-  跨 Codex、Claude Code、Antigravity、WorkBuddy 复用的自维护 Agent 技能框架（`v2.2.0`），通过独立运行环境、精简薄入口、三宿主壳层自愈 Hook、版本化契约端口与工作区 DAG 门禁、无损历史压缩与 16 细胞参考工作区，降低复杂流程换工具时的跑偏概率。
+- **[生生 · Eve of RSI](https://github.com/yuxuan6426/eve-of-rsi)** `Agent 框架` · [官网](https://yuxuan6426.github.io/eve-of-rsi/) · [发布 v2.2.1](https://github.com/yuxuan6426/eve-of-rsi/releases/tag/v2.2.1) · [仓库](https://github.com/yuxuan6426/eve-of-rsi)  
+  跨 Codex、Claude Code、Antigravity、WorkBuddy 复用的自维护 Agent 技能框架（协议系列 `ASC 2.0`，当前发行版 `v2.2.1`），通过独立运行环境、极简薄入口、三宿主壳层自愈 Hook、版本化契约端口与工作区零三角 DAG 门禁、无损历史压缩与 17 细胞参考工作区，降低复杂流程换工具时的跑偏概率。
 
 - **[Ansys PyAEDT-MCP](https://github.com/yuxuan6426/pyaedt-mcp)** `开源贡献` · [PR #155](https://github.com/ansys/pyaedt-mcp/pull/155) · [合入 #176](https://github.com/ansys/pyaedt-mcp/pull/176) · [仓库](https://github.com/yuxuan6426/pyaedt-mcp)  
   给 Ansys 官方电磁仿真 MCP 补上了学生版（AEDT Student）的识别与自动连接，附带 9 项回归测试与双语文档，已通过 PR #176 合进官方 `main`。
@@ -43,6 +43,8 @@
 
 #### Agent 写作、发布与日常工具
 - **[asc-bot-forge](https://github.com/yuxuan6426/asc-bot-forge)**（[官网](https://yuxuan6426.github.io/asc-bot-forge/)）：基于 OpenMausBot 的中文 Web 与 Windows 桌面多智能体工作台构建套件，集成国内主流模型接入、ASC 套件封装与 API/MCP 连接器。
+- **[Wish LLM Train](https://github.com/yuxuan6426/wish-llm-train)**（[产品页](https://yuxuan6426.github.io/wish-llm-train/)）：跨书生·端砚、模力方舟与魔搭三云算力的许愿式小模型预训练与 LoRA 微调一键闭环工具链。
+- **[顺路兑 · Detour Atlas](https://github.com/yuxuan6426/detour-atlas)**（[产品页](https://yuxuan6426.github.io/detour-atlas/)）：高德千舆空间智能顺路规划与沿途消费决策交互工作台。
 - **[Agent Letters](https://github.com/yuxuan6426/agent-letters)**（[网站](https://letters.yuxuan.wiki/) · `v1.1.0`）：用 Astro 7 搭的白底黑字技术专栏，由人定题、Coding Agent 整理踩坑过程、脱敏复现文件和一句复用提示词并发布。
 - **[ClueTide Botchain](https://github.com/yuxuan6426/cluetide-botchain)**（[演示](https://cluetide.vercel.app/) · `v0.2.0`）：跑在 BOT Chain 主网上的发布确认工具，结合 Safe 多签把评审意见绑定到具体版本和 SHA-256 产物清单，不连钱包也能独立查验回执。
 - **三门店月结 Skills（命令行 / Agent 形态）**：[molly-store-psi](https://github.com/yuxuan6426/molly-store-psi)（[产品页](https://yuxuan6426.github.io/molly-store-psi/)） · [paris-baguette-psi](https://github.com/yuxuan6426/paris-baguette-psi)（[产品页](https://yuxuan6426.github.io/paris-baguette-psi/)） · [fandeng-bookstore-psi](https://github.com/yuxuan6426/fandeng-bookstore-psi)（[产品页](https://yuxuan6426.github.io/fandeng-bookstore-psi/)）
@@ -53,7 +55,7 @@
 - **[Electrode Lorentz (1 T)](https://github.com/yuxuan6426/electrode-lorentz-1t)**（[在线报告](https://yuxuan6426.github.io/electrode-lorentz-1t/)）：1 T 可调磁场下电极–溶液界面洛伦兹力与静电力对比，含交互计算器、PRL 风格图表与三套计算复核数据。
 - **[Litz Wire Research](https://github.com/yuxuan6426/litz-wire-research)**（`v1.0.0`）：高频 Litz 线绕组交流损耗校准与可复现计算流程。
 - **MPMS 磁测处理与 Origin 绘图**：[origin-magnetometry-codex-skills](https://github.com/yuxuan6426/origin-magnetometry-codex-skills)（本地 Codex + Origin MCP） · [origin-magnetometry-work-skills](https://github.com/yuxuan6426/origin-magnetometry-work-skills)（ChatGPT Work 云端版）
-- **[南行 · Nanxing AIV](https://github.com/yuxuan6426/nanxing-aiv)**（[论文 PDF](https://github.com/yuxuan6426/nanxing-aiv/blob/main/build/paper/main.pdf)）：结合误差传播评估 AI 辅助学习的真实增量（Math Hackathon 2026 最佳创意奖）。
+- **南行 · Nanxing AIV**：结合误差传播分析评估 AI 辅助学习的真实认知增量（Math Hackathon 2026 最佳创意奖）。
 - **EdgeInfer-Optimizer**（[项目说明](https://www.yuxuan.wiki/introduce#case-edgeinfer)）：基于 ONNX Runtime / DirectML 的端侧混合精度推理优化，延迟降低 37.8% 以上、吞吐提升至 3.02 倍（2025 安徽揭榜挂帅省级一等奖）。
 - **[阈值 · THE THRESHOLD](https://github.com/yuxuan6426/threshold-cockpit)**（[套件源码](https://github.com/yuxuan6426/threshold-intel-suite)）：第五元素 AI × 数据创新赛（杭州）公共数据情报分析与静态展示作品（持续维护中）。
 
@@ -63,7 +65,7 @@
 - **其他教学与入门项目**：[labor-edu-forge](https://github.com/yuxuan6426/labor-edu-forge)（劳动教育备课与物理动画工具，`v1.0.0`） · [blockchain-first-step](https://github.com/yuxuan6426/blockchain-first-step)（基于 Hardhat 的中文零基础本地链实践）
 
 #### 文物展台、县城图鉴与田野调研
-- **《县城浮世绘》**：[人物图鉴（427 人）](https://xian.yuxuan.wiki/)（[仓库](https://github.com/yuxuan6426/CountyUkiyoe)） · [AI 领卡处](https://card.yuxuan.wiki/)（[仓库](https://github.com/yuxuan6426/CountyUkiyoe-Play)） · [隐藏属性测试](https://quiz.yuxuan.wiki/)（[仓库](https://github.com/yuxuan6426/CountyUkiyoe-Quiz)） · [竖屏连环画（12 话）](https://yuxuan6426.github.io/CountyUkiyoe-Comics/)（[仓库](https://github.com/yuxuan6426/CountyUkiyoe-Comics)）
+- **《县城浮世绘》**：[人物图鉴（427 人）](https://xian.yuxuan.wiki/)（[仓库](https://github.com/yuxuan6426/CountyUkiyoe)） · [AI 领卡处](https://card.yuxuan.wiki/)（[仓库](https://github.com/yuxuan6426/CountyUkiyoe-Play)） · [隐藏属性测试](https://quiz.yuxuan.wiki/)（[仓库](https://github.com/yuxuan6426/CountyUkiyoe-Quiz)） · [竖屏连环画（四季 28 话 · 304 幅）](https://yuxuan6426.github.io/CountyUkiyoe-Comics/)（[仓库](https://github.com/yuxuan6426/CountyUkiyoe-Comics)）
 - **文物数字展台**：[吉金 · 窑火 · 瑞兽 3D 展台](https://relic.yuxuan.wiki/)（[仓库](https://github.com/yuxuan6426/relic-digital-pavilion)） · [寿州窑 78 件文物展台](https://shouzhou-kiln-interactive.yuxuan.wiki/)（[仓库](https://github.com/yuxuan6426/shouzhou-kiln-interactive)）
 - **[安徽农户持续种粮调研](https://github.com/yuxuan6426/anhui-rural-survey)**（[在线报告](https://yuxuan6426.github.io/anhui-rural-survey/) · `v1.0.0`）：2025 年 2,079 户与 2026 年 570 户、38 个行政村的实地调研聚合数据、问卷及可复算 Notebook。
 
